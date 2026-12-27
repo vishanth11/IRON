@@ -1,0 +1,60 @@
+[
+  {
+    "n_total": 2216,
+    "n_accepted": 735,
+    "n_abstained": 1481,
+    "coverage": 0.3316787003610108,
+    "abstention_rate": 0.6683212996389891,
+    "selective_accuracy": 1.0,
+    "selective_macro_f1": 1.0,
+    "selective_balanced_accuracy": null,
+    "accepted_positives": 0,
+    "abstained_positives": 3,
+    "reason_counts": {
+      "accepted": 735,
+      "out_of_distribution": 1035,
+      "uncertainty_elevated": 446
+    },
+    "policy_note": "Configured operational policy; not experimentally validated on sparse positives.",
+    "min_confidence": 0.5
+  },
+  {
+    "n_total": 2216,
+    "n_accepted": 735,
+    "n_abstained": 1481,
+    "coverage": 0.3316787003610108,
+    "abstention_rate": 0.6683212996389891,
+    "selective_accuracy": 1.0,
+    "selective_macro_f1": 1.0,
+    "selective_balanced_accuracy": null,
+    "accepted_positives": 0,
+    "abstained_positives": 3,
+    "reason_counts": {
+      "accepted": 735,
+      "low_model_score": 289,
+      "out_of_distribution": 1035,
+      "uncertainty_elevated": 157
+    },
+    "policy_note": "Configured operational policy; not experimentally validated on sparse positives.",
+    "min_confidence": 0.7
+  },
+  {
+    "n_total": 2216,
+    "n_accepted": 571,
+    "n_abstained": 1645,
+    "coverage": 0.25767148014440433,
+    "abstention_rate": 0.7423285198555957,
+    "selective_accuracy": 1.0,
+    "selective_macro_f1": 1.0,
+    "selective_balanced_accuracy": null,
+    "accepted_positives": 0,
+    "abstained_positives": 3,
+    "reason_counts": {
+      "accepted": 571,
+      "low_model_score": 610,
+      "out_of_distribution": 1035
+    },
+    "policy_note": "Configured operational policy; not experimentally validated on sparse positives.",
+    "min_confidence": 0.9
+  }
+]

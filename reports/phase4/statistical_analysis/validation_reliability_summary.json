@@ -1,0 +1,14 @@
+{
+  "total_samples": 2216,
+  "prediction_available_count": 1181,
+  "prediction_available_rate": 0.532942238267148,
+  "abstained_count": 1035,
+  "abstained_rate": 0.46705776173285196,
+  "ood_flagged_count": 1035,
+  "incomplete_count": 0,
+  "status_counts": {
+    "Out-of-Distribution Input": 1035,
+    "Prediction Available": 735,
+    "Uncertainty Elevated": 446
+  }
+}

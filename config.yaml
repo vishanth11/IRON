@@ -1,0 +1,13 @@
+project:
+  name: IRON
+  title: Replay-Based Evaluation of a Lightweight Edge-AI Pipeline for Transformer Fault Classification Using Recorded Electrical and Thermal Data
+  timezone: UTC
+data:
+  allowed_extensions: [csv, parquet]
+  timestamp_column: timestamp
+  column_mapping: {}
+  source_type: unknown
+  max_upload_mb: 200
+logging:
+  level: INFO
+  path: reports/application.log

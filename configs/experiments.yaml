@@ -1,0 +1,16 @@
+experiments:
+  electrical_only:
+    enabled: true
+    modalities: [electrical]
+  thermal_only:
+    enabled: true
+    modalities: [thermal]
+  multimodal:
+    enabled: true
+    modalities: [electrical, thermal]
+comparison:
+  require_identical_sample_ids: true
+  split_strategy: chronological
+  random_seed: 42
+  target: null
+  target_status: pending_dataset_audit

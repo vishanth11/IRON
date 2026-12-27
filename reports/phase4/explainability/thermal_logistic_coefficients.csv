@@ -1,0 +1,4 @@
+feature,coefficient,abs_coefficient,odds_ratio_per_unit,direction,causal_disclaimer
+Overview:OLI,-2.056659925890499,2.056659925890499,0.12788038733631824,negative_score_association,statistical association only; not physical causation
+Overview:ATI,-1.3042387028197546,1.3042387028197546,0.27137905653402894,negative_score_association,statistical association only; not physical causation
+Overview:WTI,0.0,0.0,1.0,positive_score_association,statistical association only; not physical causation

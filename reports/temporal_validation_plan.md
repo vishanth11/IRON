@@ -1,0 +1,3 @@
+# Temporal validation plan — actual dataset
+
+The source has no transformer ID or session ID. It is treated as one monitoring source. Model evaluation uses a chronological split, not random rows. Because all-five paired positives are concentrated in July–September 2019, the declared training, validation, and test date periods are recorded in `reports/paired_population_manifest.json`. Validation has very few positives and therefore cannot support broad hyperparameter tuning; use fixed, modest classical baselines and report this limitation. No windows cross split boundaries; model inputs are contemporaneous row telemetry, not future observations.

@@ -1,0 +1,25 @@
+{
+  "thermal_isolation_forest": {
+    "validation_rows": 2216,
+    "flagged_count": 1035,
+    "flagged_fraction": 0.46705776173285196,
+    "stress_2sd_flagged_fraction": 0.8646209386281588
+  },
+  "thermal_mahalanobis": {
+    "threshold_99pct_train": 3.4192492531282492,
+    "flagged_count": 270,
+    "flagged_fraction": 0.12184115523465704,
+    "stress_2sd_flagged_fraction": 0.4074909747292419
+  },
+  "multimodal_isolation_forest": {
+    "validation_rows": 2216,
+    "flagged_count": 2216,
+    "flagged_fraction": 1.0
+  },
+  "multimodal_mahalanobis": {
+    "threshold_99pct_train": 15.453043576307993,
+    "flagged_count": 2182,
+    "flagged_fraction": 0.9846570397111913
+  },
+  "limitation": "OOD/novelty detection is not fault detection; synthetic stress inputs do not prove real-world generalization."
+}

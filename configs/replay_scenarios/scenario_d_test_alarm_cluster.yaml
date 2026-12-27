@@ -1,0 +1,13 @@
+scenario_id: scenario_d_test_alarm_cluster
+title: "Out-of-Sample Test Chronology Alarm Cluster"
+source_recording: data/processed/distributed_transformer_paired.csv
+split: test
+start_time: "2019-08-16 08:00:00"
+end_time: "2019-08-16 15:00:00"
+model_id: thermal_only__logistic_regression__seed42
+playback_speed: 5.0
+fast_mode: true
+expected_data_quality: "Contains 5 recorded OTI alarm/trip observations (09:45, 10:00, 10:15, 12:45, 13:00)."
+target_available: true
+limitations:
+  - "Replay demonstration on recorded test chronology; no model tuning or selection occurs here."

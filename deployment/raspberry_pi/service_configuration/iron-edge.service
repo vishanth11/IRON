@@ -1,0 +1,15 @@
+[Unit]
+Description=IRON Edge Transformer Monitoring Service (Local Offline Gateway)
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/iron-edge
+Environment="PYTHONPATH=/opt/iron-edge"
+ExecStart=/opt/iron-edge/deployment/raspberry_pi/run.sh
+Restart=on-failure
+RestartSec=5
+KillSignal=SIGTERM
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,14 @@
+scenario_id: scenario_a_normal_validation
+title: "Normal-Looking Historical Validation Interval"
+source_recording: data/processed/distributed_transformer_paired.csv
+split: validation
+start_time: "2019-07-20 00:00:00"
+end_time: "2019-07-20 12:00:00"
+model_id: thermal_only__logistic_regression__seed42
+playback_speed: 5.0
+fast_mode: true
+expected_data_quality: "Quality-eligible paired rows with no recorded OTI alarm or trip."
+target_available: true
+limitations:
+  - "Absence of recorded alarm does not establish verified physical normal operation."
+  - "Single monitoring source; no transformer ID."

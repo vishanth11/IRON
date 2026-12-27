@@ -1,0 +1,71 @@
+{
+  "thermal_only__logistic_regression__seed42": {
+    "n_rows": 2216,
+    "n_blocks": 27,
+    "n_positive_blocks": 2,
+    "min_positive_blocks_for_inference": 5,
+    "inference_status": "descriptive_only_insufficient_positive_blocks",
+    "statistical_significance_claimed": false,
+    "macro_f1_point": 0.4795646190952871,
+    "macro_f1_ci95_descriptive": [
+      0.45290988034998947,
+      0.5067352808080029
+    ],
+    "balanced_accuracy_point": 0.9405784003615002,
+    "balanced_accuracy_ci95_descriptive": [
+      0.9025087617407326,
+      0.9702069079171686
+    ],
+    "accuracy_ci95_descriptive": [
+      0.8063268561540884,
+      0.9457267863459498
+    ],
+    "limitation": "Only 2 temporal blocks contain positive labels (< 5); intervals are descriptive only."
+  },
+  "electrical_only__logistic_regression__seed42": {
+    "n_rows": 2216,
+    "n_blocks": 27,
+    "n_positive_blocks": 2,
+    "min_positive_blocks_for_inference": 5,
+    "inference_status": "descriptive_only_insufficient_positive_blocks",
+    "statistical_significance_claimed": false,
+    "macro_f1_point": 0.4994352834876892,
+    "macro_f1_ci95_descriptive": [
+      0.4987934279549066,
+      0.49989011539719697
+    ],
+    "balanced_accuracy_point": 0.4995481247175779,
+    "balanced_accuracy_ci95_descriptive": [
+      0.49889203892270817,
+      0.5
+    ],
+    "accuracy_ci95_descriptive": [
+      0.9951853303912193,
+      0.9995605581682214
+    ],
+    "limitation": "Only 2 temporal blocks contain positive labels (< 5); intervals are descriptive only."
+  },
+  "multimodal__logistic_regression__seed42": {
+    "n_rows": 2216,
+    "n_blocks": 27,
+    "n_positive_blocks": 2,
+    "min_positive_blocks_for_inference": 5,
+    "inference_status": "descriptive_only_insufficient_positive_blocks",
+    "statistical_significance_claimed": false,
+    "macro_f1_point": 0.4992090395480226,
+    "macro_f1_ci95_descriptive": [
+      0.4985135747739133,
+      0.49978018248344575
+    ],
+    "balanced_accuracy_point": 0.4990962494351559,
+    "balanced_accuracy_ci95_descriptive": [
+      0.4979591373754583,
+      0.5
+    ],
+    "accuracy_ci95_descriptive": [
+      0.9940719224707094,
+      0.9991211163364427
+    ],
+    "limitation": "Only 2 temporal blocks contain positive labels (< 5); intervals are descriptive only."
+  }
+}

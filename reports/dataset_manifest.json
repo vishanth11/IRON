@@ -1,0 +1,37 @@
+{
+  "dataset_name": "Distributed Transformer Monitoring",
+  "creator": "Sreshta Putchala",
+  "source_url": "https://www.kaggle.com/datasets/sreshta140/ai-transformer-monitoring",
+  "source_version": "Version 1",
+  "download_date_utc": "2026-12-27T13:39:09.5847153Z",
+  "imported_at_utc": "2026-12-27T13:50:14.367975+00:00",
+  "license_or_terms": "Kaggle page states 'Data files \u00a9 Original Authors'; no standard redistribution license was confirmed.",
+  "files": [
+    {
+      "filename": "CurrentVoltage.csv",
+      "size_bytes": 1428576,
+      "sha256": "885fad08ecc4fd631a8ab483573796f0ca0dbcddbb6d252d7c2b23cc9b18eae7"
+    },
+    {
+      "filename": "Overview.csv",
+      "size_bytes": 1003649,
+      "sha256": "99c371db6d8fb73669ab5036e1cdaae93a8f590dfb0bc1301807cfc415888be7"
+    },
+    {
+      "filename": "Power.csv",
+      "size_bytes": 1183477,
+      "sha256": "f1aa074386c9d7e72b06105f8732d168e57227c240f70f7985563aced53b0128"
+    },
+    {
+      "filename": "PowerFactor.csv",
+      "size_bytes": 1739626,
+      "sha256": "cc36cec106b1be03a13d62da5d6b5d0fe24da9a140817f0ceac1ea715f0e39a7"
+    },
+    {
+      "filename": "TotalPower.csv",
+      "size_bytes": 1560439,
+      "sha256": "0e1995281f5857435be846ff0716151eca044f5c4362b16064c16e947046b623"
+    }
+  ],
+  "status": "downloaded_and_hashed"
+}

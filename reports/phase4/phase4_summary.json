@@ -1,0 +1,552 @@
+{
+  "experiment": {
+    "experiment_id": "phase4_validation_reliability_suite_seed4204",
+    "dataset_version": "Distributed Transformer Monitoring / Kaggle version 1",
+    "reference_model_version": "thermal_only__logistic_regression__seed42",
+    "selected_checkpoint": "models\\checkpoints\\thermal_only__logistic_regression__seed42.joblib",
+    "selection_status": "No Phase 3 winner selected (3 positive validation rows); thermal_only__logistic_regression__seed42 is the fixed compact linear reference.",
+    "evaluation_split": "validation",
+    "validation_rows": 2216,
+    "validation_positives": 3,
+    "test_labels_used": false,
+    "test_predictions_altered": false,
+    "random_seed": 4204,
+    "environment": {
+      "python": "3.12.10",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "cpu": "AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD"
+    }
+  },
+  "clean_validation_metrics_reference": {
+    "accuracy": 0.8813176895306859,
+    "balanced_accuracy": 0.9405784003615002,
+    "macro_f1": 0.4795646190952871,
+    "precision": 0.011278195488721804,
+    "recall": 1.0,
+    "negative_recall": 0.8811568007230004,
+    "positive_recall": 1.0,
+    "false_positive_rate": 0.11884319927699954,
+    "false_negative_rate": 0.0,
+    "tn": 1950,
+    "fp": 263,
+    "fn": 0,
+    "tp": 3
+  },
+  "top_permutation_features_thermal": [
+    {
+      "feature": "Overview:OLI",
+      "importance_mean": 0.0512823668790504,
+      "importance_std": 0.0009853067416767144,
+      "importance_min": 0.04937691017268486,
+      "importance_max": 0.05380665070969498,
+      "scoring": "f1_macro"
+    },
+    {
+      "feature": "Overview:ATI",
+      "importance_mean": 0.044977724733437634,
+      "importance_std": 0.0008848814464989681,
+      "importance_min": 0.04308064176298987,
+      "importance_max": 0.04653313645685114,
+      "scoring": "f1_macro"
+    },
+    {
+      "feature": "Overview:WTI",
+      "importance_mean": 0.0,
+      "importance_std": 0.0,
+      "importance_min": 0.0,
+      "importance_max": 0.0,
+      "scoring": "f1_macro"
+    }
+  ],
+  "top_permutation_features_multimodal": [
+    {
+      "feature": "TotalPower:KWH_I",
+      "importance_mean": 0.00010565551378654004,
+      "importance_std": 5.0066571820787164e-05,
+      "importance_min": 0.0,
+      "importance_max": 0.00022644854643993906,
+      "scoring": "f1_macro"
+    },
+    {
+      "feature": "PowerFactor:MDIL1",
+      "importance_mean": 3.7736305768631964e-05,
+      "importance_std": 6.750819015512357e-05,
+      "importance_min": 0.0,
+      "importance_max": 0.00022644854643993906,
+      "scoring": "f1_macro"
+    },
+    {
+      "feature": "TotalPower:MPD",
+      "importance_mean": 7.546578668656452e-06,
+      "importance_std": 2.8236711820449073e-05,
+      "importance_min": 0.0,
+      "importance_max": 0.00011319868002984679,
+      "scoring": "f1_macro"
+    },
+    {
+      "feature": "TotalPower:MKVAD",
+      "importance_mean": 7.546578668656452e-06,
+      "importance_std": 2.8236711820449073e-05,
+      "importance_min": 0.0,
+      "importance_max": 0.00011319868002984679,
+      "scoring": "f1_macro"
+    },
+    {
+      "feature": "CurrentVoltage:IL2",
+      "importance_mean": 0.0,
+      "importance_std": 0.0,
+      "importance_min": 0.0,
+      "importance_max": 0.0,
+      "scoring": "f1_macro"
+    },
+    {
+      "feature": "CurrentVoltage:INUT",
+      "importance_mean": 0.0,
+      "importance_std": 0.0,
+      "importance_min": 0.0,
+      "importance_max": 0.0,
+      "scoring": "f1_macro"
+    },
+    {
+      "feature": "Power:WL1",
+      "importance_mean": 0.0,
+      "importance_std": 0.0,
+      "importance_min": 0.0,
+      "importance_max": 0.0,
+      "scoring": "f1_macro"
+    },
+    {
+      "feature": "Power:WL2",
+      "importance_mean": 0.0,
+      "importance_std": 0.0,
+      "importance_min": 0.0,
+      "importance_max": 0.0,
+      "scoring": "f1_macro"
+    },
+    {
+      "feature": "CurrentVoltage:VL31",
+      "importance_mean": 0.0,
+      "importance_std": 0.0,
+      "importance_min": 0.0,
+      "importance_max": 0.0,
+      "scoring": "f1_macro"
+    },
+    {
+      "feature": "CurrentVoltage:IL1",
+      "importance_mean": 0.0,
+      "importance_std": 0.0,
+      "importance_min": 0.0,
+      "importance_max": 0.0,
+      "scoring": "f1_macro"
+    }
+  ],
+  "grouped_modality_importance_multimodal": [
+    {
+      "group": "thermal",
+      "n_features": 3,
+      "baseline_score": 0.4992090395480226,
+      "importance_mean": -0.0002563553092455336,
+      "importance_std": 0.00014219101665842614,
+      "metric": "macro_f1",
+      "method": "joint row permutation; avoids naive summation across correlated features",
+      "relative_positive_share": NaN
+    },
+    {
+      "group": "electrical",
+      "n_features": 42,
+      "baseline_score": 0.4992090395480226,
+      "importance_mean": -0.0002752183296452197,
+      "importance_std": 9.705416838071311e-05,
+      "metric": "macro_f1",
+      "method": "joint row permutation; avoids naive summation across correlated features",
+      "relative_positive_share": NaN
+    },
+    {
+      "group": "thermal",
+      "n_features": 3,
+      "baseline_score": 0.4990962494351559,
+      "importance_mean": -0.0005121253200783123,
+      "importance_std": 0.0002841437979348607,
+      "metric": "balanced_accuracy",
+      "method": "joint row permutation; avoids naive summation across correlated features",
+      "relative_positive_share": NaN
+    },
+    {
+      "group": "electrical",
+      "n_features": 42,
+      "baseline_score": 0.4990962494351559,
+      "importance_mean": -0.000549781593613478,
+      "importance_std": 0.00019393579680581909,
+      "metric": "balanced_accuracy",
+      "method": "joint row permutation; avoids naive summation across correlated features",
+      "relative_positive_share": NaN
+    }
+  ],
+  "high_correlation_pairs_count_0_90": 84,
+  "multicollinearity_clusters": 8,
+  "robustness_comparison": [
+    {
+      "model_id": "thermal_only__logistic_regression__seed42",
+      "modality": "thermal_only",
+      "clean_macro_f1": 0.4795646190952871,
+      "clean_balanced_accuracy": 0.9405784003615002,
+      "worst_noise_macro_f1": 0.46848693673619485,
+      "worst_drift_macro_f1": 0.4795646190952871,
+      "min_consistency_scored": 0.12003610108303249,
+      "abstained_dropout_scenarios": 4,
+      "scored_perturbation_scenarios": 13
+    },
+    {
+      "model_id": "thermal_only__linear_svm__seed42",
+      "modality": "thermal_only",
+      "clean_macro_f1": 0.46533587668196114,
+      "clean_balanced_accuracy": 0.92069588793493,
+      "worst_noise_macro_f1": 0.4597586335040311,
+      "worst_drift_macro_f1": 0.4795646190952871,
+      "min_consistency_scored": 0.15974729241877256,
+      "abstained_dropout_scenarios": 4,
+      "scored_perturbation_scenarios": 13
+    },
+    {
+      "model_id": "thermal_only__random_forest__seed42",
+      "modality": "thermal_only",
+      "clean_macro_f1": 0.4827264239028945,
+      "clean_balanced_accuracy": 0.46723904202440125,
+      "worst_noise_macro_f1": 0.48200093501636276,
+      "worst_drift_macro_f1": 0.4827264239028945,
+      "min_consistency_scored": 0.06543321299638989,
+      "abstained_dropout_scenarios": 0,
+      "scored_perturbation_scenarios": 17
+    },
+    {
+      "model_id": "thermal_only__hist_gradient_boosting__seed42",
+      "modality": "thermal_only",
+      "clean_macro_f1": 0.4827264239028945,
+      "clean_balanced_accuracy": 0.46723904202440125,
+      "worst_noise_macro_f1": 0.48200093501636276,
+      "worst_drift_macro_f1": 0.4827264239028945,
+      "min_consistency_scored": 0.06543321299638989,
+      "abstained_dropout_scenarios": 0,
+      "scored_perturbation_scenarios": 17
+    },
+    {
+      "model_id": "electrical_only__logistic_regression__seed42",
+      "modality": "electrical_only",
+      "clean_macro_f1": 0.4994352834876892,
+      "clean_balanced_accuracy": 0.4995481247175779,
+      "worst_noise_macro_f1": 0.4992090395480226,
+      "worst_drift_macro_f1": 0.4994352834876892,
+      "min_consistency_scored": 0.9981949458483754,
+      "abstained_dropout_scenarios": 4,
+      "scored_perturbation_scenarios": 11
+    },
+    {
+      "model_id": "multimodal__logistic_regression__seed42",
+      "modality": "multimodal",
+      "clean_macro_f1": 0.4992090395480226,
+      "clean_balanced_accuracy": 0.4990962494351559,
+      "worst_noise_macro_f1": 0.4992090395480226,
+      "worst_drift_macro_f1": 0.4992090395480226,
+      "min_consistency_scored": 0.9977436823104693,
+      "abstained_dropout_scenarios": 6,
+      "scored_perturbation_scenarios": 15
+    },
+    {
+      "model_id": "multimodal__random_forest__seed42",
+      "modality": "multimodal",
+      "clean_macro_f1": 0.49966132309776473,
+      "clean_balanced_accuracy": 0.5,
+      "worst_noise_macro_f1": 0.49966132309776473,
+      "worst_drift_macro_f1": 0.49966132309776473,
+      "min_consistency_scored": 1.0,
+      "abstained_dropout_scenarios": 0,
+      "scored_perturbation_scenarios": 21
+    },
+    {
+      "model_id": "multimodal__hist_gradient_boosting__seed42",
+      "modality": "multimodal",
+      "clean_macro_f1": 0.49966132309776473,
+      "clean_balanced_accuracy": 0.5,
+      "worst_noise_macro_f1": 0.49966132309776473,
+      "worst_drift_macro_f1": 0.49966132309776473,
+      "min_consistency_scored": 0.9995487364620939,
+      "abstained_dropout_scenarios": 0,
+      "scored_perturbation_scenarios": 21
+    }
+  ],
+  "calibration_and_uncertainty": [
+    {
+      "model_id": "thermal_only__logistic_regression__seed42",
+      "modality": "thermal_only",
+      "brier_score_uncalibrated": 0.07998771014094405,
+      "ece_10_bins_uncalibrated": 0.17458806068805574,
+      "calibration_fit_status": "not_fitted_insufficient_class_support",
+      "mean_entropy_correct_nats": 0.2636829208355487,
+      "mean_entropy_incorrect_nats": 0.6235863890091764,
+      "validation_positives": 3
+    },
+    {
+      "model_id": "thermal_only__random_forest__seed42",
+      "modality": "thermal_only",
+      "brier_score_uncalibrated": 0.051801529501020786,
+      "ece_10_bins_uncalibrated": 0.064814839863247,
+      "calibration_fit_status": "not_fitted_insufficient_class_support",
+      "mean_entropy_correct_nats": 0.03307973744483529,
+      "mean_entropy_incorrect_nats": 0.3755065811171184,
+      "validation_positives": 3
+    },
+    {
+      "model_id": "thermal_only__hist_gradient_boosting__seed42",
+      "modality": "thermal_only",
+      "brier_score_uncalibrated": 0.052921464873163036,
+      "ece_10_bins_uncalibrated": 0.061925732629493746,
+      "calibration_fit_status": "not_fitted_insufficient_class_support",
+      "mean_entropy_correct_nats": 0.02801616388799214,
+      "mean_entropy_incorrect_nats": 0.344326300851739,
+      "validation_positives": 3
+    },
+    {
+      "model_id": "electrical_only__logistic_regression__seed42",
+      "modality": "electrical_only",
+      "brier_score_uncalibrated": 0.0021509413592943815,
+      "ece_10_bins_uncalibrated": 0.0024730389850556437,
+      "calibration_fit_status": "not_fitted_insufficient_class_support",
+      "mean_entropy_correct_nats": 0.0008257104041558593,
+      "mean_entropy_incorrect_nats": 0.1220900192483663,
+      "validation_positives": 3
+    },
+    {
+      "model_id": "multimodal__logistic_regression__seed42",
+      "modality": "multimodal",
+      "brier_score_uncalibrated": 0.002592406539749866,
+      "ece_10_bins_uncalibrated": 0.0029928473134818215,
+      "calibration_fit_status": "not_fitted_insufficient_class_support",
+      "mean_entropy_correct_nats": 0.0006121258493060015,
+      "mean_entropy_incorrect_nats": 0.24973684023780934,
+      "validation_positives": 3
+    }
+  ],
+  "top_shifted_features_train_vs_val": [
+    {
+      "feature": "TotalPower:KWH",
+      "reference_n": 869,
+      "current_n": 2216,
+      "reference_mean": 376.9342727272727,
+      "current_mean": 29402.516588898914,
+      "reference_std": 675.0691363039623,
+      "current_std": 16104.784921605506,
+      "missing_rate_delta": 0.0,
+      "ks_statistic": 1.0,
+      "ks_p_value": 0.0,
+      "psi": 13.22263853173028,
+      "js_divergence_bits": 0.7580261792155262
+    },
+    {
+      "feature": "TotalPower:KVARH",
+      "reference_n": 869,
+      "current_n": 2216,
+      "reference_mean": 386.69080322209436,
+      "current_mean": 29765.5083032491,
+      "reference_std": 688.8698724219572,
+      "current_std": 16290.609695176545,
+      "missing_rate_delta": 0.0,
+      "ks_statistic": 1.0,
+      "ks_p_value": 0.0,
+      "psi": 13.22263853173028,
+      "js_divergence_bits": 0.7580261792155262
+    },
+    {
+      "feature": "TotalPower:KWH_I",
+      "reference_n": 869,
+      "current_n": 2216,
+      "reference_mean": 3.005524741081703,
+      "current_mean": 17.885450361010836,
+      "reference_std": 6.20443311654814,
+      "current_std": 40.57420956649801,
+      "missing_rate_delta": 0.0,
+      "ks_statistic": 0.7776579370453611,
+      "ks_p_value": 8.25e-322,
+      "psi": 10.823854398934857,
+      "js_divergence_bits": 0.580429893117612
+    },
+    {
+      "feature": "TotalPower:KW",
+      "reference_n": 869,
+      "current_n": 2216,
+      "reference_mean": 11.935113924050635,
+      "current_mean": 68.59770216606498,
+      "reference_std": 23.640385112534748,
+      "current_std": 23.647369097292184,
+      "missing_rate_delta": 0.0,
+      "ks_statistic": 0.7831182777830861,
+      "ks_p_value": 7.95e-322,
+      "psi": 10.819314575581627,
+      "js_divergence_bits": 0.5853887101945814
+    },
+    {
+      "feature": "TotalPower:KVA",
+      "reference_n": 869,
+      "current_n": 2216,
+      "reference_mean": 12.185327963176064,
+      "current_mean": 69.41429467509025,
+      "reference_std": 24.093015283372054,
+      "current_std": 23.670347397896034,
+      "missing_rate_delta": 0.0,
+      "ks_statistic": 0.7813360724181909,
+      "ks_p_value": 8.05e-322,
+      "psi": 10.797267902289638,
+      "js_divergence_bits": 0.5824953358800972
+    },
+    {
+      "feature": "CurrentVoltage:IL1",
+      "reference_n": 869,
+      "current_n": 2216,
+      "reference_mean": 18.440276179516687,
+      "current_mean": 98.2076263537906,
+      "reference_std": 36.29388404119889,
+      "current_std": 36.49224771238771,
+      "missing_rate_delta": 0.0,
+      "ks_statistic": 0.7721518987341772,
+      "ks_p_value": 8.55e-322,
+      "psi": 9.99425784215333,
+      "js_divergence_bits": 0.5285358152789367
+    },
+    {
+      "feature": "PowerFactor:Sum_PF",
+      "reference_n": 869,
+      "current_n": 2216,
+      "reference_mean": -39.941426927502874,
+      "current_mean": 10.020351985559568,
+      "reference_std": 40.07954272767618,
+      "current_std": 2.2616776908280274,
+      "missing_rate_delta": 0.0,
+      "ks_statistic": 0.7638936202033126,
+      "ks_p_value": 9e-322,
+      "psi": 9.288747070091196,
+      "js_divergence_bits": 0.5457293810535224
+    },
+    {
+      "feature": "CurrentVoltage:INUT",
+      "reference_n": 869,
+      "current_n": 2216,
+      "reference_mean": 4.663406214039125,
+      "current_mean": 27.17157039711191,
+      "reference_std": 9.690988323220182,
+      "current_std": 13.522615916166641,
+      "missing_rate_delta": 0.0,
+      "ks_statistic": 0.7717006351962711,
+      "ks_p_value": 8.6e-322,
+      "psi": 6.2384457518975935,
+      "js_divergence_bits": 0.5390398593439296
+    },
+    {
+      "feature": "CurrentVoltage:VL3",
+      "reference_n": 869,
+      "current_n": 2216,
+      "reference_mean": 241.69528193325664,
+      "current_mean": 231.85870938628156,
+      "reference_std": 10.25278152250069,
+      "current_std": 8.059516649472528,
+      "missing_rate_delta": 0.0,
+      "ks_statistic": 0.6220857411107834,
+      "ks_p_value": 7.576102062447018e-228,
+      "psi": 5.054922814579998,
+      "js_divergence_bits": 0.3980165111573614
+    },
+    {
+      "feature": "CurrentVoltage:VL2",
+      "reference_n": 869,
+      "current_n": 2216,
+      "reference_mean": 241.8729574223245,
+      "current_mean": 230.04458483754516,
+      "reference_std": 10.147126804810004,
+      "current_std": 11.970803361967368,
+      "missing_rate_delta": 0.0,
+      "ks_statistic": 0.7223119440994048,
+      "ks_p_value": 4.580957e-318,
+      "psi": 4.959765169379727,
+      "js_divergence_bits": 0.4835563056406373
+    }
+  ],
+  "ood_summary": {
+    "thermal_isolation_forest": {
+      "validation_rows": 2216,
+      "flagged_count": 1035,
+      "flagged_fraction": 0.46705776173285196,
+      "stress_2sd_flagged_fraction": 0.8646209386281588
+    },
+    "thermal_mahalanobis": {
+      "threshold_99pct_train": 3.4192492531282492,
+      "flagged_count": 270,
+      "flagged_fraction": 0.12184115523465704,
+      "stress_2sd_flagged_fraction": 0.4074909747292419
+    },
+    "multimodal_isolation_forest": {
+      "validation_rows": 2216,
+      "flagged_count": 2216,
+      "flagged_fraction": 1.0
+    },
+    "multimodal_mahalanobis": {
+      "threshold_99pct_train": 15.453043576307993,
+      "flagged_count": 2182,
+      "flagged_fraction": 0.9846570397111913
+    },
+    "limitation": "OOD/novelty detection is not fault detection; synthetic stress inputs do not prove real-world generalization."
+  },
+  "temporal_block_bootstrap": {
+    "n_rows": 2216,
+    "n_blocks": 27,
+    "n_positive_blocks": 2,
+    "min_positive_blocks_for_inference": 5,
+    "inference_status": "descriptive_only_insufficient_positive_blocks",
+    "statistical_significance_claimed": false,
+    "macro_f1_point": 0.4795646190952871,
+    "macro_f1_ci95_descriptive": [
+      0.45290988034998947,
+      0.5067352808080029
+    ],
+    "balanced_accuracy_point": 0.9405784003615002,
+    "balanced_accuracy_ci95_descriptive": [
+      0.9025087617407326,
+      0.9702069079171686
+    ],
+    "accuracy_ci95_descriptive": [
+      0.8063268561540884,
+      0.9457267863459498
+    ],
+    "limitation": "Only 2 temporal blocks contain positive labels (< 5); intervals are descriptive only."
+  },
+  "validation_reliability_summary": {
+    "total_samples": 2216,
+    "prediction_available_count": 1181,
+    "prediction_available_rate": 0.532942238267148,
+    "abstained_count": 1035,
+    "abstained_rate": 0.46705776173285196,
+    "ood_flagged_count": 1035,
+    "incomplete_count": 0,
+    "status_counts": {
+      "Out-of-Distribution Input": 1035,
+      "Prediction Available": 735,
+      "Uncertainty Elevated": 446
+    }
+  },
+  "example_phase5_inference_output": {
+    "sample_id": "ca38c66ac4fde0a8e003",
+    "model_version": "thermal_only__logistic_regression__seed42",
+    "predicted_class": null,
+    "class_probabilities": null,
+    "predictive_entropy": 0.10936864340933802,
+    "ensemble_disagreement": 0.0,
+    "data_quality_status": "complete",
+    "ood_status": "out_of_distribution",
+    "reliability_status": "Out-of-Distribution Input",
+    "prediction_available": false
+  },
+  "limitations": [
+    "No Phase 3 winner was selected; models/selected/ remains empty due to only 3 validation positives.",
+    "Validation contains only 3 positive observations across 2 calendar days, preventing reliable Platt/Isotonic calibration or statistical significance claims.",
+    "Overview:WTI is strictly binary {0, 1}; continuous noise/drift was restricted to numeric channels ATI/OLI and electrical telemetry.",
+    "Optional `shap` library is not installed; exact interventional linear Shapley was computed for linear models, and tree SHAP is reported as unavailable_dependency.",
+    "All stress tests are synthetic perturbations on recorded telemetry and do not prove real-world field generalization."
+  ]
+}

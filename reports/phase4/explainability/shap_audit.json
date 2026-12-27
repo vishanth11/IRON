@@ -1,0 +1,31 @@
+{
+  "thermal_logistic": {
+    "status": "computed",
+    "method": "exact_linear_shapley_margin_space",
+    "shap_package_used": false,
+    "background_rows": 200,
+    "evaluated_rows": 2216,
+    "n_features": 3,
+    "base_value_margin": -0.6483063970588692,
+    "max_additivity_error": 8.881784197001252e-16
+  },
+  "multimodal_logistic": {
+    "status": "computed",
+    "method": "exact_linear_shapley_margin_space",
+    "shap_package_used": false,
+    "background_rows": 200,
+    "evaluated_rows": 2216,
+    "n_features": 45,
+    "base_value_margin": -9.989246323013532,
+    "max_additivity_error": 2.1316282072803006e-14
+  },
+  "multimodal_random_forest": {
+    "status": "unavailable_dependency",
+    "method": "shap_tree_explainer_not_installed",
+    "shap_package_used": false,
+    "reason": "Optional `shap` package is not installed for RandomForestClassifier; use permutation or local sensitivity attribution.",
+    "background_rows": 200,
+    "evaluated_rows": 2216,
+    "n_features": 45
+  }
+}

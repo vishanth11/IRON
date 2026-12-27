@@ -1,0 +1,418 @@
+{
+  "scenarios_executed": 4,
+  "total_records_processed": 115,
+  "total_windows_generated": 115,
+  "total_predictions_generated": 112,
+  "total_windows_rejected": 3,
+  "total_alerts_generated": 28,
+  "scenarios": [
+    {
+      "scenario_id": "scenario_a_normal_validation",
+      "status": {
+        "mode": "RECORDED_DATA_REPLAY \u2014 NOT A PHYSICAL SENSOR CONNECTION",
+        "session_id": "sess_44fcadf159b1",
+        "state": "COMPLETED",
+        "recording_path": "data\\processed\\distributed_transformer_paired.csv",
+        "model_version": "thermal_only__logistic_regression__seed42",
+        "playback_speed": 5.0,
+        "fast_mode": true,
+        "cursor": 49,
+        "total_records": 49,
+        "progress_fraction": 1.0,
+        "records_processed": 49,
+        "windows_generated": 49,
+        "windows_rejected": 0,
+        "predictions_generated": 49,
+        "alerts_generated": 10,
+        "active_alerts": 2,
+        "operational_state": "WARNING",
+        "source_timestamp": "2019-07-20T12:00:00",
+        "processing_timestamp": "2026-12-27T16:25:00.506996+00:00",
+        "last_error": null
+      },
+      "alert_categories": {
+        "model_reliability": 3,
+        "ai_classification": 6,
+        "measurement_threshold": 1
+      },
+      "triggering_rules": {
+        "model_high_uncertainty": 2,
+        "ai_isolated_abnormal": 5,
+        "model_out_of_distribution": 1,
+        "ai_persistent_abnormal": 1,
+        "oil_level_indicator_low_demo": 1
+      },
+      "performance": {
+        "records_timed": 49,
+        "wall_elapsed_seconds": 10.527748799999245,
+        "cpu_time_seconds": 8.078125,
+        "cpu_utilization_approx_pct": 76.73174154763818,
+        "replay_records_per_second": 4.654366373179755,
+        "windows_per_minute": 279.2619823907853,
+        "predictions_per_minute": 279.2619823907853,
+        "active_alert_count": 2,
+        "queue_size": 0,
+        "processing_errors": 0,
+        "rss_memory_mb": 172.1953125,
+        "tracemalloc_peak_mb": 23.84371280670166,
+        "throughput_disclaimer": "Accelerated recorded-data replay throughput; not physical hardware acquisition rate.",
+        "stages": {
+          "data_read": {
+            "median_ms": 1.5973,
+            "p95_ms": 2.3446599999999997,
+            "mean_ms": 1.6749877551020407,
+            "max_ms": 4.6098
+          },
+          "buffer_and_window": {
+            "median_ms": 1.3958,
+            "p95_ms": 2.0529399999999995,
+            "mean_ms": 1.5499183673469388,
+            "max_ms": 4.8015
+          },
+          "preprocessing": {
+            "median_ms": 5.3026,
+            "p95_ms": 8.57044,
+            "mean_ms": 5.572971428571429,
+            "max_ms": 10.0377
+          },
+          "inference": {
+            "median_ms": 1.9203,
+            "p95_ms": 3.6912599999999993,
+            "mean_ms": 2.241561224489796,
+            "max_ms": 6.5095
+          },
+          "reliability_postprocessing": {
+            "median_ms": 120.4393,
+            "p95_ms": 171.32755999999998,
+            "mean_ms": 128.3763224489796,
+            "max_ms": 182.9916
+          },
+          "alert_processing": {
+            "median_ms": 0.3014,
+            "p95_ms": 0.5850599999999996,
+            "mean_ms": 0.34792653061224493,
+            "max_ms": 0.6552
+          },
+          "database_write": {
+            "median_ms": 51.6191,
+            "p95_ms": 56.755939999999995,
+            "mean_ms": 48.669159183673464,
+            "max_ms": 64.1787
+          },
+          "end_to_end": {
+            "median_ms": 207.5699,
+            "p95_ms": 261.19344,
+            "mean_ms": 213.6695081632653,
+            "max_ms": 285.5914
+          }
+        }
+      }
+    },
+    {
+      "scenario_id": "scenario_b_alarm_transition_validation",
+      "status": {
+        "mode": "RECORDED_DATA_REPLAY \u2014 NOT A PHYSICAL SENSOR CONNECTION",
+        "session_id": "sess_7089df087803",
+        "state": "COMPLETED",
+        "recording_path": "data\\processed\\distributed_transformer_paired.csv",
+        "model_version": "thermal_only__logistic_regression__seed42",
+        "playback_speed": 2.0,
+        "fast_mode": true,
+        "cursor": 17,
+        "total_records": 17,
+        "progress_fraction": 1.0,
+        "records_processed": 17,
+        "windows_generated": 17,
+        "windows_rejected": 0,
+        "predictions_generated": 17,
+        "alerts_generated": 5,
+        "active_alerts": 1,
+        "operational_state": "WARNING",
+        "source_timestamp": "2019-07-16T16:00:00",
+        "processing_timestamp": "2026-12-27T16:25:07.200714+00:00",
+        "last_error": null
+      },
+      "alert_categories": {
+        "ai_classification": 2,
+        "measurement_threshold": 2,
+        "model_reliability": 1
+      },
+      "triggering_rules": {
+        "ai_isolated_abnormal": 2,
+        "source_indicator_oti_alarm": 1,
+        "model_high_uncertainty": 1,
+        "oil_level_indicator_low_demo": 1
+      },
+      "performance": {
+        "records_timed": 17,
+        "wall_elapsed_seconds": 3.5419932999648154,
+        "cpu_time_seconds": 2.546875,
+        "cpu_utilization_approx_pct": 71.90513319224233,
+        "replay_records_per_second": 4.799557356635562,
+        "windows_per_minute": 287.97344139813373,
+        "predictions_per_minute": 287.97344139813373,
+        "active_alert_count": 1,
+        "queue_size": 0,
+        "processing_errors": 0,
+        "rss_memory_mb": 177.40234375,
+        "tracemalloc_peak_mb": 28.148245811462402,
+        "throughput_disclaimer": "Accelerated recorded-data replay throughput; not physical hardware acquisition rate.",
+        "stages": {
+          "data_read": {
+            "median_ms": 1.3577,
+            "p95_ms": 1.9602999999999997,
+            "mean_ms": 1.4602470588235295,
+            "max_ms": 2.1699
+          },
+          "buffer_and_window": {
+            "median_ms": 1.2101,
+            "p95_ms": 1.5059399999999998,
+            "mean_ms": 1.2966764705882354,
+            "max_ms": 1.6925
+          },
+          "preprocessing": {
+            "median_ms": 4.9092,
+            "p95_ms": 5.94292,
+            "mean_ms": 4.8796647058823535,
+            "max_ms": 6.163
+          },
+          "inference": {
+            "median_ms": 1.7822,
+            "p95_ms": 2.8272199999999996,
+            "mean_ms": 1.9981411764705883,
+            "max_ms": 3.0845
+          },
+          "reliability_postprocessing": {
+            "median_ms": 117.3701,
+            "p95_ms": 131.52957999999998,
+            "mean_ms": 118.79778235294118,
+            "max_ms": 143.3427
+          },
+          "alert_processing": {
+            "median_ms": 0.3016,
+            "p95_ms": 0.5592199999999999,
+            "mean_ms": 0.3532176470588235,
+            "max_ms": 0.6569
+          },
+          "database_write": {
+            "median_ms": 51.4709,
+            "p95_ms": 56.45204,
+            "mean_ms": 52.128088235294115,
+            "max_ms": 57.4334
+          },
+          "end_to_end": {
+            "median_ms": 202.8652,
+            "p95_ms": 220.52164,
+            "mean_ms": 204.88387647058823,
+            "max_ms": 227.3642
+          }
+        }
+      }
+    },
+    {
+      "scenario_id": "scenario_c_conflicting_quality_validation",
+      "status": {
+        "mode": "RECORDED_DATA_REPLAY \u2014 NOT A PHYSICAL SENSOR CONNECTION",
+        "session_id": "sess_f070ca3a4cb5",
+        "state": "COMPLETED",
+        "recording_path": "data\\processed\\distributed_transformer_paired.csv",
+        "model_version": "thermal_only__logistic_regression__seed42",
+        "playback_speed": 5.0,
+        "fast_mode": true,
+        "cursor": 20,
+        "total_records": 20,
+        "progress_fraction": 1.0,
+        "records_processed": 20,
+        "windows_generated": 20,
+        "windows_rejected": 2,
+        "predictions_generated": 18,
+        "alerts_generated": 5,
+        "active_alerts": 1,
+        "operational_state": "WARNING",
+        "source_timestamp": "2019-07-18T17:00:00",
+        "processing_timestamp": "2026-12-27T16:25:14.261364+00:00",
+        "last_error": null
+      },
+      "alert_categories": {
+        "data_quality": 2,
+        "model_reliability": 2,
+        "measurement_threshold": 1
+      },
+      "triggering_rules": {
+        "sensor_incomplete_or_conflict": 2,
+        "model_high_uncertainty": 2,
+        "oil_level_indicator_low_demo": 1
+      },
+      "performance": {
+        "records_timed": 20,
+        "wall_elapsed_seconds": 3.8641806999221444,
+        "cpu_time_seconds": 2.828125,
+        "cpu_utilization_approx_pct": 73.18821814044517,
+        "replay_records_per_second": 5.175741393357448,
+        "windows_per_minute": 310.54448360144687,
+        "predictions_per_minute": 279.4900352413022,
+        "active_alert_count": 1,
+        "queue_size": 0,
+        "processing_errors": 0,
+        "rss_memory_mb": 178.70703125,
+        "tracemalloc_peak_mb": 28.148245811462402,
+        "throughput_disclaimer": "Accelerated recorded-data replay throughput; not physical hardware acquisition rate.",
+        "stages": {
+          "data_read": {
+            "median_ms": 1.67825,
+            "p95_ms": 2.1556100000000002,
+            "mean_ms": 1.642595,
+            "max_ms": 2.4161
+          },
+          "buffer_and_window": {
+            "median_ms": 1.6531,
+            "p95_ms": 2.0611550000000003,
+            "mean_ms": 1.5958700000000001,
+            "max_ms": 2.1591
+          },
+          "preprocessing": {
+            "median_ms": 5.72935,
+            "p95_ms": 6.973295000000001,
+            "mean_ms": 5.124689999999999,
+            "max_ms": 8.3583
+          },
+          "inference": {
+            "median_ms": 1.74395,
+            "p95_ms": 3.0521700000000003,
+            "mean_ms": 1.876795,
+            "max_ms": 3.1922
+          },
+          "reliability_postprocessing": {
+            "median_ms": 118.836,
+            "p95_ms": 139.00458999999998,
+            "mean_ms": 109.42303999999999,
+            "max_ms": 139.1963
+          },
+          "alert_processing": {
+            "median_ms": 0.2973,
+            "p95_ms": 0.44421,
+            "mean_ms": 0.32605,
+            "max_ms": 0.4444
+          },
+          "database_write": {
+            "median_ms": 51.43765,
+            "p95_ms": 57.69869000000001,
+            "mean_ms": 47.97196,
+            "max_ms": 79.8202
+          },
+          "end_to_end": {
+            "median_ms": 206.97665,
+            "p95_ms": 230.109375,
+            "mean_ms": 189.988835,
+            "max_ms": 231.4712
+          }
+        }
+      }
+    },
+    {
+      "scenario_id": "scenario_d_test_alarm_cluster",
+      "status": {
+        "mode": "RECORDED_DATA_REPLAY \u2014 NOT A PHYSICAL SENSOR CONNECTION",
+        "session_id": "sess_63ea5e313392",
+        "state": "COMPLETED",
+        "recording_path": "data\\processed\\distributed_transformer_paired.csv",
+        "model_version": "thermal_only__logistic_regression__seed42",
+        "playback_speed": 5.0,
+        "fast_mode": true,
+        "cursor": 29,
+        "total_records": 29,
+        "progress_fraction": 1.0,
+        "records_processed": 29,
+        "windows_generated": 29,
+        "windows_rejected": 1,
+        "predictions_generated": 28,
+        "alerts_generated": 8,
+        "active_alerts": 2,
+        "operational_state": "WARNING",
+        "source_timestamp": "2019-08-16T15:00:00",
+        "processing_timestamp": "2026-12-27T16:25:23.399277+00:00",
+        "last_error": null
+      },
+      "alert_categories": {
+        "model_reliability": 2,
+        "ai_classification": 2,
+        "measurement_threshold": 3,
+        "data_quality": 1
+      },
+      "triggering_rules": {
+        "model_high_uncertainty": 1,
+        "ai_isolated_abnormal": 2,
+        "source_indicator_oti_alarm": 2,
+        "model_out_of_distribution": 1,
+        "sensor_incomplete_or_conflict": 1,
+        "oil_level_indicator_low_demo": 1
+      },
+      "performance": {
+        "records_timed": 29,
+        "wall_elapsed_seconds": 5.887163800070994,
+        "cpu_time_seconds": 4.328125,
+        "cpu_utilization_approx_pct": 73.51799859803131,
+        "replay_records_per_second": 4.925971314005275,
+        "windows_per_minute": 295.55827884031646,
+        "predictions_per_minute": 285.36661405271934,
+        "active_alert_count": 2,
+        "queue_size": 0,
+        "processing_errors": 0,
+        "rss_memory_mb": 180.5078125,
+        "tracemalloc_peak_mb": 28.148245811462402,
+        "throughput_disclaimer": "Accelerated recorded-data replay throughput; not physical hardware acquisition rate.",
+        "stages": {
+          "data_read": {
+            "median_ms": 1.5353,
+            "p95_ms": 2.128519999999999,
+            "mean_ms": 1.5849448275862068,
+            "max_ms": 2.3867
+          },
+          "buffer_and_window": {
+            "median_ms": 1.3201,
+            "p95_ms": 1.9562599999999999,
+            "mean_ms": 1.425658620689655,
+            "max_ms": 2.5881
+          },
+          "preprocessing": {
+            "median_ms": 4.8744,
+            "p95_ms": 6.73452,
+            "mean_ms": 5.0373413793103445,
+            "max_ms": 7.1111
+          },
+          "inference": {
+            "median_ms": 1.7493,
+            "p95_ms": 2.74588,
+            "mean_ms": 1.914251724137931,
+            "max_ms": 3.0165
+          },
+          "reliability_postprocessing": {
+            "median_ms": 120.9028,
+            "p95_ms": 128.94954,
+            "mean_ms": 116.95826896551725,
+            "max_ms": 129.9146
+          },
+          "alert_processing": {
+            "median_ms": 0.2978,
+            "p95_ms": 0.5784199999999995,
+            "mean_ms": 0.3405206896551724,
+            "max_ms": 0.7732
+          },
+          "database_write": {
+            "median_ms": 51.9184,
+            "p95_ms": 100.47083999999985,
+            "mean_ms": 50.68828620689655,
+            "max_ms": 131.1177
+          },
+          "end_to_end": {
+            "median_ms": 208.5052,
+            "p95_ms": 254.84075999999988,
+            "mean_ms": 200.7276724137931,
+            "max_ms": 278.9233
+          }
+        }
+      }
+    }
+  ],
+  "disclaimer": "Accelerated recorded-data replay throughput on development machine; not physical sensor acquisition."
+}

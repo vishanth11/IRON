@@ -1,0 +1,13 @@
+scenario_id: scenario_c_conflicting_quality_validation
+title: "Validation Interval with Conflicting Duplicate-Minute Quality Flags"
+source_recording: data/processed/distributed_transformer_paired.csv
+split: validation
+start_time: "2019-07-18 11:00:00"
+end_time: "2019-07-18 17:00:00"
+model_id: thermal_only__logistic_regression__seed42
+playback_speed: 5.0
+fast_mode: true
+expected_data_quality: "Contains conflicting duplicate-minute source groups (12:23, 16:03) rejected by input validator."
+target_available: true
+limitations:
+  - "Conflicting rows are intentionally rejected from AI inference to prevent corrupt predictions."

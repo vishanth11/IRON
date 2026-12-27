@@ -1,0 +1,5 @@
+group,n_features,baseline_score,importance_mean,importance_std,metric,method,relative_positive_share
+thermal,3,0.4992090395480226,-0.0002563553092455336,0.00014219101665842614,macro_f1,joint row permutation; avoids naive summation across correlated features,
+electrical,42,0.4992090395480226,-0.0002752183296452197,9.705416838071311e-05,macro_f1,joint row permutation; avoids naive summation across correlated features,
+thermal,3,0.4990962494351559,-0.0005121253200783123,0.0002841437979348607,balanced_accuracy,joint row permutation; avoids naive summation across correlated features,
+electrical,42,0.4990962494351559,-0.000549781593613478,0.00019393579680581909,balanced_accuracy,joint row permutation; avoids naive summation across correlated features,

@@ -1,0 +1,14 @@
+scenario_id: scenario_b_alarm_transition_validation
+title: "Validation Interval with Documented OTI Alarm Transition"
+source_recording: data/processed/distributed_transformer_paired.csv
+split: validation
+start_time: "2019-07-16 12:00:00"
+end_time: "2019-07-16 16:00:00"
+model_id: thermal_only__logistic_regression__seed42
+playback_speed: 2.0
+fast_mode: true
+expected_data_quality: "Contains documented OTI alarm/trip transitions at 13:45 and 14:00."
+target_available: true
+limitations:
+  - "Validation contains only 3 positive rows total across the entire split."
+  - "OOD detector may flag operating regimes outside June-July training baseline."

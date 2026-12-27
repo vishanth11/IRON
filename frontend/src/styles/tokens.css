@@ -1,0 +1,32 @@
+:root {
+  --bg-primary: #090b12;
+  --bg-secondary: #101522;
+  --bg-card: #151d2c;
+  --bg-elevated: #1b2638;
+
+  --accent-primary: #786bff;
+  --accent-secondary: #38bdf8;
+  --status-success: #2dd4a7;
+  --status-warning: #f5b84b;
+  --status-critical: #f06464;
+
+  --text-primary: #f4f6fc;
+  --text-secondary: #a1abc0;
+  --text-muted: #707b92;
+
+  --border-subtle: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --border-accent: rgba(120, 107, 255, 0.35);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 22px;
+
+  --font-sans: 'Inter', 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-display: 'Space Grotesk', 'Manrope', 'Inter', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --shadow-card: 0 12px 32px -12px rgba(2, 5, 14, 0.7);
+  --shadow-elevated: 0 20px 44px -16px rgba(4, 7, 18, 0.85);
+}

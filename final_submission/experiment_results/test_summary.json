@@ -1,0 +1,7 @@
+{
+  "pytest_passed": 41,
+  "pytest_failed": 0,
+  "pytest_skipped": 0,
+  "compileall_exit": 0,
+  "physical_hardware_tests": "pending_hardware"
+}

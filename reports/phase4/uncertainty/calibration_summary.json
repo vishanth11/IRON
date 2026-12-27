@@ -1,0 +1,30 @@
+{
+  "reference_model": "thermal_only__logistic_regression__seed42",
+  "calibration_status": "not_fitted_insufficient_class_support",
+  "calibration_reason": "Only 3 positive validation examples (< 10); post-hoc calibration would overfit.",
+  "uncalibrated_metrics": {
+    "brier_score": 0.07998771014094405,
+    "expected_calibration_error_10_bins": 0.17458806068805574,
+    "n": 2216,
+    "positive_count": 3
+  },
+  "uncertainty_separation": {
+    "n_total": 2216,
+    "n_correct": 1953,
+    "n_incorrect": 263,
+    "mean_entropy_all": 0.30639709598431414,
+    "mean_entropy_correct": 0.2636829208355487,
+    "mean_entropy_incorrect": 0.6235863890091764,
+    "max_entropy_observed": 0.693111458637883,
+    "mean_disagreement_all": 0.011913357400722021,
+    "mean_disagreement_correct": 0.013517665130568355,
+    "mean_disagreement_incorrect": 0.0
+  },
+  "thermal_ensemble_mean_disagreement": 0.011913357400722021,
+  "multimodal_ensemble_mean_disagreement": 0.0027527075812274365,
+  "mc_dropout_interface_verified": {
+    "active_dropout_layers": 2,
+    "max_stochastic_pass_diff": 0.32739412784576416,
+    "note": "Interface verification only on untrained weights; deep learning not justified on 23 positive training rows."
+  }
+}

@@ -1,0 +1,95 @@
+timestamp_column: DeviceTimeStamp
+files:
+  CurrentVoltage.csv:
+    DeviceTimeStamp: timestamp
+    VL1: phase_voltage_l1
+    VL2: phase_voltage_l2
+    VL3: phase_voltage_l3
+    IL1: line_current_l1
+    IL2: line_current_l2
+    IL3: line_current_l3
+    VL12: line_voltage_l12
+    VL23: line_voltage_l23
+    VL31: line_voltage_l31
+    INUT: neutral_current
+  Overview.csv:
+    DeviceTimeStamp: timestamp
+    OTI: oil_temperature_indicator
+    WTI: winding_temperature_indicator
+    ATI: ambient_temperature_indicator
+    OLI: oil_level_indicator
+    OTI_A: oil_temperature_indicator_alarm
+    OTI_T: oil_temperature_indicator_trip
+    MOG_A: magnetic_oil_gauge_indicator
+  Power.csv:
+    DeviceTimeStamp: timestamp
+    WL1: WL1
+    WL2: WL2
+    WL3: WL3
+    VAL1: VAL1
+    VAL2: VAL2
+    VAL3: VAL3
+    RVAL1: RVAL1
+    RVAL2: RVAL2
+    RVAL3: RVAL3
+  PowerFactor.csv:
+    DeviceTimeStamp: timestamp
+    PFL1: phase_power_factor_l1
+    PFL2: phase_power_factor_l2
+    PFL3: phase_power_factor_l3
+    Avg_PF: average_power_factor
+    Sum_PF: Sum_PF
+    FRQ: frequency_indicator
+    THDVL1: voltage_thd_l1
+    THDVL2: voltage_thd_l2
+    THDVL3: voltage_thd_l3
+    THDIL1: current_thd_l1
+    THDIL2: current_thd_l2
+    THDIL3: current_thd_l3
+    MDIL1: MDIL1
+    MDIL2: MDIL2
+    MDIL3: MDIL3
+  TotalPower.csv:
+    DeviceTimeStamp: timestamp
+    KWH: KWH
+    KWH_I: KWH_I
+    KVARH: KVARH
+    KW: KW
+    KVA: KVA
+    KVAR: KVAR
+    MPD: MPD
+    MKVAD: MKVAD
+field_metadata:
+  DeviceTimeStamp: {unit: unknown, datatype: datetime, meaning: source timestamp, modality: metadata}
+  VL1: {unit: unknown, meaning: phase line 1 voltage, modality: electrical, semantic_status: source_documented}
+  VL2: {unit: unknown, meaning: phase line 2 voltage, modality: electrical, semantic_status: source_documented}
+  VL3: {unit: unknown, meaning: phase line 3 voltage, modality: electrical, semantic_status: source_documented}
+  IL1: {unit: unknown, meaning: line 1 current, modality: electrical, semantic_status: source_documented}
+  IL2: {unit: unknown, meaning: line 2 current, modality: electrical, semantic_status: source_documented}
+  IL3: {unit: unknown, meaning: line 3 current, modality: electrical, semantic_status: source_documented}
+  VL12: {unit: unknown, meaning: line voltage 1 to 2, modality: electrical, semantic_status: source_documented}
+  VL23: {unit: unknown, meaning: line voltage 2 to 3, modality: electrical, semantic_status: source_documented}
+  VL31: {unit: unknown, meaning: line voltage 3 to 1, modality: electrical, semantic_status: source_documented}
+  INUT: {unit: unknown, meaning: neutral current, modality: electrical, semantic_status: source_documented}
+  OTI: {unit: unknown, meaning: oil temperature indicator; not verified as degrees, modality: thermal_condition, semantic_status: source_documented_indicator}
+  WTI: {unit: unknown, meaning: winding temperature indicator; values are binary in this file, modality: thermal_condition, semantic_status: source_documented_indicator}
+  ATI: {unit: unknown, meaning: ambient temperature indicator; not verified as degrees, modality: thermal_condition, semantic_status: source_documented_indicator}
+  OLI: {unit: unknown, meaning: oil level indicator; not verified as percent, modality: thermal_condition, semantic_status: source_documented_indicator}
+  OTI_A: {unit: binary_state, meaning: oil temperature indicator alarm, modality: target_candidate, semantic_status: source_documented_alarm}
+  OTI_T: {unit: binary_state, meaning: oil temperature indicator trip, modality: target_candidate, semantic_status: source_documented_trip}
+  MOG_A: {unit: binary_state, meaning: magnetic oil gauge indicator, modality: thermal_condition, semantic_status: source_documented_indicator_not_confirmed_alarm}
+  WL1: {unit: unknown, meaning: source field in Power.csv, modality: electrical_power, semantic_status: unverified}
+  WL2: {unit: unknown, meaning: source field in Power.csv, modality: electrical_power, semantic_status: unverified}
+  WL3: {unit: unknown, meaning: source field in Power.csv, modality: electrical_power, semantic_status: unverified}
+  VAL1: {unit: unknown, meaning: source field in Power.csv, modality: electrical_power, semantic_status: unverified}
+  VAL2: {unit: unknown, meaning: source field in Power.csv, modality: electrical_power, semantic_status: unverified}
+  VAL3: {unit: unknown, meaning: source field in Power.csv, modality: electrical_power, semantic_status: unverified}
+  RVAL1: {unit: unknown, meaning: source field in Power.csv, modality: electrical_power, semantic_status: unverified}
+  RVAL2: {unit: unknown, meaning: source field in Power.csv, modality: electrical_power, semantic_status: unverified}
+  RVAL3: {unit: unknown, meaning: source field in Power.csv, modality: electrical_power, semantic_status: unverified}
+source_attribution:
+  dataset_name: Distributed Transformer Monitoring
+  creator: Sreshta Putchala
+  source_url: https://www.kaggle.com/datasets/sreshta140/ai-transformer-monitoring
+  source_version: 1
+  license: Data files © Original Authors; redistribution terms not confirmed

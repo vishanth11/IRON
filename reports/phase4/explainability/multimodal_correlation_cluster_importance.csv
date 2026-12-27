@@ -1,0 +1,23 @@
+group,n_features,baseline_score,importance_mean,importance_std,metric,method,relative_positive_share
+cluster_01_CurrentVoltage,12,0.4990962494351559,0.00016568760355476126,0.0001341203885460226,balanced_accuracy,joint row permutation; avoids naive summation across correlated features,0.7333333333333333
+cluster_17_PowerFactor:MD,4,0.4990962494351559,4.518752824220762e-05,9.354707085527227e-05,balanced_accuracy,joint row permutation; avoids naive summation across correlated features,0.19999999999999998
+cluster_16_PowerFactor:MD,1,0.4990962494351559,1.5062509414069207e-05,5.8336848112782476e-05,balanced_accuracy,joint row permutation; avoids naive summation across correlated features,0.06666666666666667
+cluster_03_CurrentVoltage,1,0.4990962494351559,0.0,0.0,balanced_accuracy,joint row permutation; avoids naive summation across correlated features,0.0
+cluster_04_Power:RVAL1,1,0.4990962494351559,0.0,0.0,balanced_accuracy,joint row permutation; avoids naive summation across correlated features,0.0
+cluster_02_CurrentVoltage,3,0.4990962494351559,0.0,0.0,balanced_accuracy,joint row permutation; avoids naive summation across correlated features,0.0
+cluster_11_PowerFactor:FR,1,0.4990962494351559,0.0,0.0,balanced_accuracy,joint row permutation; avoids naive summation across correlated features,0.0
+cluster_05_Power:RVAL2,1,0.4990962494351559,0.0,0.0,balanced_accuracy,joint row permutation; avoids naive summation across correlated features,0.0
+cluster_06_Power:RVAL3,2,0.4990962494351559,0.0,0.0,balanced_accuracy,joint row permutation; avoids naive summation across correlated features,0.0
+cluster_07_PowerFactor:PF,1,0.4990962494351559,0.0,0.0,balanced_accuracy,joint row permutation; avoids naive summation across correlated features,0.0
+cluster_09_PowerFactor:PF,1,0.4990962494351559,0.0,0.0,balanced_accuracy,joint row permutation; avoids naive summation across correlated features,0.0
+cluster_19_Overview:WTI,1,0.4990962494351559,0.0,0.0,balanced_accuracy,joint row permutation; avoids naive summation across correlated features,0.0
+cluster_10_PowerFactor:Av,2,0.4990962494351559,0.0,0.0,balanced_accuracy,joint row permutation; avoids naive summation across correlated features,0.0
+cluster_08_PowerFactor:PF,1,0.4990962494351559,-1.5062509414069207e-05,5.833684811278248e-05,balanced_accuracy,joint row permutation; avoids naive summation across correlated features,0.0
+cluster_00_CurrentVoltage,3,0.4990962494351559,-4.518752824220762e-05,0.00015276172701826708,balanced_accuracy,joint row permutation; avoids naive summation across correlated features,0.0
+cluster_14_PowerFactor:TH,1,0.4990962494351559,-4.518752824220762e-05,9.354707085527227e-05,balanced_accuracy,joint row permutation; avoids naive summation across correlated features,0.0
+cluster_13_PowerFactor:TH,1,0.4990962494351559,-0.0002108751317969541,0.00018048093915904432,balanced_accuracy,joint row permutation; avoids naive summation across correlated features,0.0
+cluster_15_PowerFactor:TH,1,0.4990962494351559,-0.00021087513179695778,0.00015899944657680874,balanced_accuracy,joint row permutation; avoids naive summation across correlated features,0.0
+cluster_18_TotalPower:KVA,2,0.4990962494351559,-0.0002410001506250888,0.00019966450557805973,balanced_accuracy,joint row permutation; avoids naive summation across correlated features,0.0
+cluster_21_Overview:OLI,1,0.4990962494351559,-0.0004820003012501702,0.00020684035617580043,balanced_accuracy,joint row permutation; avoids naive summation across correlated features,0.0
+cluster_12_PowerFactor:TH,3,0.4990962494351559,-0.0005271878294923778,0.00023645192881711265,balanced_accuracy,joint row permutation; avoids naive summation across correlated features,0.0
+cluster_20_Overview:ATI,1,0.4990962494351559,-0.0005573128483205125,0.00020684035617580675,balanced_accuracy,joint row permutation; avoids naive summation across correlated features,0.0

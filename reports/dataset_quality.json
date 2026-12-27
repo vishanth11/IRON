@@ -1,0 +1,955 @@
+{
+  "status": "audited_actual_files",
+  "dataset_name": "Distributed Transformer Monitoring",
+  "creator": "Sreshta Putchala",
+  "source_url": "https://www.kaggle.com/datasets/sreshta140/ai-transformer-monitoring",
+  "source_version": "Version 1 (Kaggle page)",
+  "downloaded_at_utc": "2026-12-27T13:39:09.5847153Z",
+  "license_or_terms": "Kaggle page states 'Data files \u00a9 Original Authors'; no standard redistribution license was confirmed.",
+  "files": {
+    "CurrentVoltage.csv": {
+      "filename": "CurrentVoltage.csv",
+      "rows": 19352,
+      "columns_count": 11,
+      "columns": [
+        "DeviceTimeStamp",
+        "VL1",
+        "VL2",
+        "VL3",
+        "IL1",
+        "IL2",
+        "IL3",
+        "VL12",
+        "VL23",
+        "VL31",
+        "INUT"
+      ],
+      "dtypes": {
+        "DeviceTimeStamp": "str",
+        "VL1": "float64",
+        "VL2": "float64",
+        "VL3": "float64",
+        "IL1": "float64",
+        "IL2": "float64",
+        "IL3": "float64",
+        "VL12": "float64",
+        "VL23": "float64",
+        "VL31": "float64",
+        "INUT": "float64"
+      },
+      "missing_values": {
+        "DeviceTimeStamp": 0,
+        "VL1": 0,
+        "VL2": 0,
+        "VL3": 0,
+        "IL1": 0,
+        "IL2": 0,
+        "IL3": 0,
+        "VL12": 0,
+        "VL23": 0,
+        "VL31": 0,
+        "INUT": 0
+      },
+      "duplicate_rows": 32,
+      "duplicate_timestamps": 437,
+      "conflicting_duplicate_timestamp_groups": 405,
+      "timestamp_range": {
+        "start": "2019-06-25T13:06:00",
+        "end": "2020-04-14T00:30:00"
+      },
+      "sampling_interval_minutes": {
+        "count": 19351,
+        "min": 0.0,
+        "median": 15.0,
+        "max": 48399.0,
+        "counts_top_20": {
+          "15.0": 16700,
+          "1.0": 931,
+          "0.0": 437,
+          "14.0": 120,
+          "16.0": 99,
+          "13.0": 95,
+          "12.0": 73,
+          "17.0": 72,
+          "3.0": 67,
+          "5.0": 63,
+          "2.0": 55,
+          "10.0": 55,
+          "7.0": 53,
+          "6.0": 50,
+          "9.0": 47,
+          "11.0": 47,
+          "4.0": 46,
+          "8.0": 45,
+          "18.0": 40,
+          "19.0": 21
+        },
+        "gaps_over_24h": 18
+      },
+      "numeric_summary": {
+        "VL1": {
+          "min": 0.0,
+          "max": 261.2,
+          "mean": 241.06801880942538,
+          "std": 9.536379559678592
+        },
+        "VL2": {
+          "min": 0.0,
+          "max": 261.3,
+          "mean": 240.51545576684578,
+          "std": 9.801129252676697
+        },
+        "VL3": {
+          "min": 0.0,
+          "max": 261.3,
+          "mean": 239.91229330301775,
+          "std": 8.846212842269097
+        },
+        "IL1": {
+          "min": 0.0,
+          "max": 224.1,
+          "mean": 73.71085675899131,
+          "std": 41.256800028624106
+        },
+        "IL2": {
+          "min": 0.0,
+          "max": 253.6,
+          "mean": 58.97059218685407,
+          "std": 40.46386719398898
+        },
+        "IL3": {
+          "min": 0.0,
+          "max": 247.3,
+          "mean": 83.22655539479122,
+          "std": 43.60935974905178
+        },
+        "VL12": {
+          "min": 0.0,
+          "max": 446.5,
+          "mean": 379.4752997106242,
+          "std": 119.96307963319136
+        },
+        "VL23": {
+          "min": 0.0,
+          "max": 444.8,
+          "mean": 378.52626085159153,
+          "std": 119.4171128079656
+        },
+        "VL31": {
+          "min": 0.0,
+          "max": 447.3,
+          "mean": 379.9693106655643,
+          "std": 120.07475196652048
+        },
+        "INUT": {
+          "min": 0.0,
+          "max": 145.8,
+          "mean": 26.315187060768917,
+          "std": 15.103268325056103
+        }
+      },
+      "unique_values_for_low_cardinality_fields": {},
+      "categorical_unique_values": {},
+      "unit_status": "unknown_not_documented",
+      "warnings": [
+        "Duplicate timestamps are present; some repeated-minute groups conflict.",
+        "One or more gaps exceed 24 hours; continuity is not established across these gaps.",
+        "Observed intervals differ from the source card's approximate 15-minute description.",
+        "Units are not declared in the available source documentation; values retain source units as unknown."
+      ]
+    },
+    "Overview.csv": {
+      "filename": "Overview.csv",
+      "rows": 20316,
+      "columns_count": 8,
+      "columns": [
+        "DeviceTimeStamp",
+        "OTI",
+        "WTI",
+        "ATI",
+        "OLI",
+        "OTI_A",
+        "OTI_T",
+        "MOG_A"
+      ],
+      "dtypes": {
+        "DeviceTimeStamp": "str",
+        "OTI": "float64",
+        "WTI": "float64",
+        "ATI": "float64",
+        "OLI": "float64",
+        "OTI_A": "float64",
+        "OTI_T": "float64",
+        "MOG_A": "float64"
+      },
+      "missing_values": {
+        "DeviceTimeStamp": 0,
+        "OTI": 0,
+        "WTI": 0,
+        "ATI": 0,
+        "OLI": 0,
+        "OTI_A": 0,
+        "OTI_T": 0,
+        "MOG_A": 0
+      },
+      "duplicate_rows": 574,
+      "duplicate_timestamps": 940,
+      "conflicting_duplicate_timestamp_groups": 363,
+      "timestamp_range": {
+        "start": "2019-06-25T13:06:00",
+        "end": "2020-04-14T00:30:00"
+      },
+      "sampling_interval_minutes": {
+        "count": 20315,
+        "min": 0.0,
+        "median": 15.0,
+        "max": 48398.0,
+        "counts_top_20": {
+          "15.0": 16632,
+          "1.0": 1096,
+          "0.0": 940,
+          "3.0": 132,
+          "5.0": 132,
+          "14.0": 131,
+          "2.0": 111,
+          "7.0": 105,
+          "4.0": 104,
+          "8.0": 98,
+          "10.0": 85,
+          "6.0": 84,
+          "12.0": 84,
+          "9.0": 74,
+          "16.0": 71,
+          "13.0": 65,
+          "11.0": 62,
+          "17.0": 37,
+          "30.0": 36,
+          "18.0": 24
+        },
+        "gaps_over_24h": 19
+      },
+      "numeric_summary": {
+        "OTI": {
+          "min": 0.0,
+          "max": 250.0,
+          "mean": 30.05606418586336,
+          "std": 12.17117866521282
+        },
+        "WTI": {
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.27047647174640677,
+          "std": 0.4442169097932574
+        },
+        "ATI": {
+          "min": 0.0,
+          "max": 44.0,
+          "mean": 27.50054144516637,
+          "std": 5.685276803980919
+        },
+        "OLI": {
+          "min": 36.0,
+          "max": 100.0,
+          "mean": 70.95304193738924,
+          "std": 27.635090252102568
+        },
+        "OTI_A": {
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.004971451073045875,
+          "std": 0.07033476557798977
+        },
+        "OTI_T": {
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.00231344752904115,
+          "std": 0.0480438248363357
+        },
+        "MOG_A": {
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.10597558574522543,
+          "std": 0.30781394502952736
+        }
+      },
+      "unique_values_for_low_cardinality_fields": {
+        "WTI": {
+          "0.0": 14821,
+          "1.0": 5495
+        },
+        "OTI_A": {
+          "0.0": 20215,
+          "1.0": 101
+        },
+        "OTI_T": {
+          "0.0": 20269,
+          "1.0": 47
+        },
+        "MOG_A": {
+          "0.0": 18163,
+          "1.0": 2153
+        }
+      },
+      "categorical_unique_values": {},
+      "unit_status": "unknown_not_documented",
+      "warnings": [
+        "Duplicate timestamps are present; some repeated-minute groups conflict.",
+        "One or more gaps exceed 24 hours; continuity is not established across these gaps.",
+        "Observed intervals differ from the source card's approximate 15-minute description.",
+        "Units are not declared in the available source documentation; values retain source units as unknown."
+      ]
+    },
+    "Power.csv": {
+      "filename": "Power.csv",
+      "rows": 19309,
+      "columns_count": 10,
+      "columns": [
+        "DeviceTimeStamp",
+        "WL1",
+        "WL2",
+        "WL3",
+        "VAL1",
+        "VAL2",
+        "VAL3",
+        "RVAL1",
+        "RVAL2",
+        "RVAL3"
+      ],
+      "dtypes": {
+        "DeviceTimeStamp": "str",
+        "WL1": "float64",
+        "WL2": "float64",
+        "WL3": "float64",
+        "VAL1": "float64",
+        "VAL2": "float64",
+        "VAL3": "float64",
+        "RVAL1": "float64",
+        "RVAL2": "float64",
+        "RVAL3": "float64"
+      },
+      "missing_values": {
+        "DeviceTimeStamp": 0,
+        "WL1": 0,
+        "WL2": 0,
+        "WL3": 0,
+        "VAL1": 0,
+        "VAL2": 0,
+        "VAL3": 0,
+        "RVAL1": 0,
+        "RVAL2": 0,
+        "RVAL3": 0
+      },
+      "duplicate_rows": 429,
+      "duplicate_timestamps": 438,
+      "conflicting_duplicate_timestamp_groups": 9,
+      "timestamp_range": {
+        "start": "2019-06-25T13:06:00",
+        "end": "2020-04-14T00:30:00"
+      },
+      "sampling_interval_minutes": {
+        "count": 19308,
+        "min": 0.0,
+        "median": 15.0,
+        "max": 48399.0,
+        "counts_top_20": {
+          "15.0": 16636,
+          "1.0": 914,
+          "0.0": 438,
+          "14.0": 125,
+          "16.0": 115,
+          "13.0": 96,
+          "17.0": 80,
+          "12.0": 70,
+          "3.0": 67,
+          "2.0": 62,
+          "10.0": 58,
+          "5.0": 52,
+          "8.0": 48,
+          "11.0": 48,
+          "7.0": 47,
+          "6.0": 47,
+          "9.0": 43,
+          "4.0": 43,
+          "18.0": 43,
+          "30.0": 27
+        },
+        "gaps_over_24h": 18
+      },
+      "numeric_summary": {
+        "WL1": {
+          "min": -0.2,
+          "max": 48.6,
+          "mean": 17.249722927132428,
+          "std": 9.23053910875899
+        },
+        "WL2": {
+          "min": -0.2,
+          "max": 52.6,
+          "mean": 13.527324045781759,
+          "std": 9.027550664968253
+        },
+        "WL3": {
+          "min": -0.2,
+          "max": 53.8,
+          "mean": 19.230685172717386,
+          "std": 9.765155307774567
+        },
+        "VAL1": {
+          "min": 0.0,
+          "max": 49.0,
+          "mean": 17.37421927598529,
+          "std": 9.276712409023018
+        },
+        "VAL2": {
+          "min": 0.0,
+          "max": 53.1,
+          "mean": 13.792184991454764,
+          "std": 9.051721106989328
+        },
+        "VAL3": {
+          "min": 0.0,
+          "max": 54.3,
+          "mean": 19.61840592469833,
+          "std": 9.857909192886066
+        },
+        "RVAL1": {
+          "min": -2.5,
+          "max": 16.8,
+          "mean": 1.600859702729297,
+          "std": 1.5651000964933321
+        },
+        "RVAL2": {
+          "min": -0.2,
+          "max": 8.9,
+          "mean": 2.386591744782226,
+          "std": 1.3306193621871554
+        },
+        "RVAL3": {
+          "min": -0.0022,
+          "max": 0.0158,
+          "mean": 0.0035248329808379515,
+          "std": 0.002028728345579145
+        }
+      },
+      "unique_values_for_low_cardinality_fields": {},
+      "categorical_unique_values": {},
+      "unit_status": "unknown_not_documented",
+      "warnings": [
+        "Duplicate timestamps are present; some repeated-minute groups conflict.",
+        "One or more gaps exceed 24 hours; continuity is not established across these gaps.",
+        "Observed intervals differ from the source card's approximate 15-minute description.",
+        "Units are not declared in the available source documentation; values retain source units as unknown."
+      ]
+    },
+    "PowerFactor.csv": {
+      "filename": "PowerFactor.csv",
+      "rows": 19308,
+      "columns_count": 16,
+      "columns": [
+        "DeviceTimeStamp",
+        "PFL1",
+        "PFL2",
+        "PFL3",
+        "Avg_PF",
+        "Sum_PF",
+        "FRQ",
+        "THDVL1",
+        "THDVL2",
+        "THDVL3",
+        "THDIL1",
+        "THDIL2",
+        "THDIL3",
+        "MDIL1",
+        "MDIL2",
+        "MDIL3"
+      ],
+      "dtypes": {
+        "DeviceTimeStamp": "str",
+        "PFL1": "float64",
+        "PFL2": "float64",
+        "PFL3": "float64",
+        "Avg_PF": "float64",
+        "Sum_PF": "float64",
+        "FRQ": "float64",
+        "THDVL1": "float64",
+        "THDVL2": "float64",
+        "THDVL3": "float64",
+        "THDIL1": "float64",
+        "THDIL2": "float64",
+        "THDIL3": "float64",
+        "MDIL1": "float64",
+        "MDIL2": "float64",
+        "MDIL3": "float64"
+      },
+      "missing_values": {
+        "DeviceTimeStamp": 0,
+        "PFL1": 0,
+        "PFL2": 0,
+        "PFL3": 0,
+        "Avg_PF": 0,
+        "Sum_PF": 0,
+        "FRQ": 0,
+        "THDVL1": 0,
+        "THDVL2": 0,
+        "THDVL3": 0,
+        "THDIL1": 0,
+        "THDIL2": 0,
+        "THDIL3": 0,
+        "MDIL1": 0,
+        "MDIL2": 0,
+        "MDIL3": 0
+      },
+      "duplicate_rows": 1,
+      "duplicate_timestamps": 431,
+      "conflicting_duplicate_timestamp_groups": 430,
+      "timestamp_range": {
+        "start": "2019-06-25T12:39:00",
+        "end": "2020-04-14T00:30:00"
+      },
+      "sampling_interval_minutes": {
+        "count": 19307,
+        "min": 0.0,
+        "median": 15.0,
+        "max": 48399.0,
+        "counts_top_20": {
+          "15.0": 16569,
+          "1.0": 918,
+          "0.0": 431,
+          "14.0": 147,
+          "16.0": 124,
+          "13.0": 105,
+          "17.0": 89,
+          "12.0": 74,
+          "3.0": 66,
+          "2.0": 62,
+          "10.0": 58,
+          "7.0": 52,
+          "11.0": 49,
+          "5.0": 48,
+          "8.0": 48,
+          "6.0": 47,
+          "4.0": 45,
+          "9.0": 44,
+          "18.0": 41,
+          "19.0": 31
+        },
+        "gaps_over_24h": 18
+      },
+      "numeric_summary": {
+        "PFL1": {
+          "min": -0.98,
+          "max": 1.0,
+          "mean": 0.9864859125750984,
+          "std": 0.02485746300498302
+        },
+        "PFL2": {
+          "min": -0.96,
+          "max": 1.0,
+          "mean": 0.9710389475864927,
+          "std": 0.03148666864808426
+        },
+        "PFL3": {
+          "min": -0.95,
+          "max": 1.0,
+          "mean": 0.9749021131137352,
+          "std": 0.027430598181015682
+        },
+        "Avg_PF": {
+          "min": -0.96,
+          "max": 1.0,
+          "mean": 0.9823244251087633,
+          "std": 0.0253889613376333
+        },
+        "Sum_PF": {
+          "min": -164.4,
+          "max": 35.2,
+          "mean": 4.820048684483115,
+          "std": 21.70652514835987
+        },
+        "FRQ": {
+          "min": 0.0,
+          "max": 50.2,
+          "mean": 49.93573648228713,
+          "std": 0.8066025330394035
+        },
+        "THDVL1": {
+          "min": 0.0,
+          "max": 6.2,
+          "mean": 1.8228609902631034,
+          "std": 0.5658423916674121
+        },
+        "THDVL2": {
+          "min": 0.0,
+          "max": 6.5,
+          "mean": 1.804329811477108,
+          "std": 0.5855849411489199
+        },
+        "THDVL3": {
+          "min": 0.0,
+          "max": 6.3,
+          "mean": 1.8305210275533457,
+          "std": 0.5762096910342525
+        },
+        "THDIL1": {
+          "min": 0.0,
+          "max": 30.6,
+          "mean": 11.245608038118913,
+          "std": 6.124002694311064
+        },
+        "THDIL2": {
+          "min": 0.0,
+          "max": 65.9,
+          "mean": 11.649186865547959,
+          "std": 6.0400910088964945
+        },
+        "THDIL3": {
+          "min": 0.0,
+          "max": 33.1,
+          "mean": 8.653444168220428,
+          "std": 4.521778821287617
+        },
+        "MDIL1": {
+          "min": 0.0,
+          "max": 234.0,
+          "mean": 149.0086751605552,
+          "std": 48.74300514879487
+        },
+        "MDIL2": {
+          "min": 0.0,
+          "max": 234.7,
+          "mean": 129.0354360886679,
+          "std": 62.81827279737943
+        },
+        "MDIL3": {
+          "min": 0.0,
+          "max": 230.5,
+          "mean": 160.75724052206337,
+          "std": 61.35147603803962
+        }
+      },
+      "unique_values_for_low_cardinality_fields": {
+        "FRQ": {
+          "50.0": 9977,
+          "49.9": 7547,
+          "49.8": 1223,
+          "50.1": 415,
+          "49.7": 108,
+          "50.2": 21,
+          "49.6": 12,
+          "0.0": 5
+        }
+      },
+      "categorical_unique_values": {},
+      "unit_status": "unknown_not_documented",
+      "warnings": [
+        "Duplicate timestamps are present; some repeated-minute groups conflict.",
+        "One or more gaps exceed 24 hours; continuity is not established across these gaps.",
+        "Observed intervals differ from the source card's approximate 15-minute description.",
+        "Units are not declared in the available source documentation; values retain source units as unknown."
+      ]
+    },
+    "TotalPower.csv": {
+      "filename": "TotalPower.csv",
+      "rows": 19248,
+      "columns_count": 9,
+      "columns": [
+        "DeviceTimeStamp",
+        "KWH",
+        "KWH_I",
+        "KVARH",
+        "KW",
+        "KVA",
+        "KVAR",
+        "MPD",
+        "MKVAD"
+      ],
+      "dtypes": {
+        "DeviceTimeStamp": "str",
+        "KWH": "float64",
+        "KWH_I": "float64",
+        "KVARH": "float64",
+        "KW": "float64",
+        "KVA": "float64",
+        "KVAR": "float64",
+        "MPD": "float64",
+        "MKVAD": "float64"
+      },
+      "missing_values": {
+        "DeviceTimeStamp": 0,
+        "KWH": 0,
+        "KWH_I": 0,
+        "KVARH": 0,
+        "KW": 0,
+        "KVA": 0,
+        "KVAR": 0,
+        "MPD": 0,
+        "MKVAD": 0
+      },
+      "duplicate_rows": 393,
+      "duplicate_timestamps": 406,
+      "conflicting_duplicate_timestamp_groups": 13,
+      "timestamp_range": {
+        "start": "2019-06-27T10:51:00",
+        "end": "2020-04-14T00:30:00"
+      },
+      "sampling_interval_minutes": {
+        "count": 19247,
+        "min": 0.0,
+        "median": 15.0,
+        "max": 48399.0,
+        "counts_top_20": {
+          "15.0": 16474,
+          "1.0": 907,
+          "0.0": 406,
+          "14.0": 158,
+          "16.0": 137,
+          "13.0": 127,
+          "17.0": 101,
+          "12.0": 73,
+          "3.0": 64,
+          "11.0": 61,
+          "7.0": 55,
+          "2.0": 51,
+          "10.0": 50,
+          "4.0": 49,
+          "9.0": 49,
+          "6.0": 47,
+          "5.0": 44,
+          "8.0": 43,
+          "18.0": 42,
+          "19.0": 40
+        },
+        "gaps_over_24h": 17
+      },
+      "numeric_summary": {
+        "KWH": {
+          "min": 0.0,
+          "max": 346071.9,
+          "mean": 162739.82402831462,
+          "std": 109130.98700367438
+        },
+        "KWH_I": {
+          "min": -54.501,
+          "max": 33000.5,
+          "mean": 17.976797537406487,
+          "std": 300.70544698941563
+        },
+        "KVARH": {
+          "min": 0.0,
+          "max": 350124.2,
+          "mean": 164581.7034842581,
+          "std": 110392.84420570452
+        },
+        "KW": {
+          "min": -0.842,
+          "max": 142.147,
+          "mean": 50.27391406899418,
+          "std": 27.018467543008853
+        },
+        "KVA": {
+          "min": 0.0,
+          "max": 142.898,
+          "mean": 50.918721165835414,
+          "std": 27.18006449020528
+        },
+        "KVAR": {
+          "min": -0.214,
+          "max": 27.042,
+          "mean": 7.656241479634248,
+          "std": 3.856359531536622
+        },
+        "MPD": {
+          "min": 0.0,
+          "max": 134.8,
+          "mean": 95.30928927680799,
+          "std": 32.73486974709765
+        },
+        "MKVAD": {
+          "min": 0.0,
+          "max": 135.7,
+          "mean": 95.92165939318372,
+          "std": 32.91790756168552
+        }
+      },
+      "unique_values_for_low_cardinality_fields": {},
+      "categorical_unique_values": {},
+      "unit_status": "unknown_not_documented",
+      "warnings": [
+        "Duplicate timestamps are present; some repeated-minute groups conflict.",
+        "One or more gaps exceed 24 hours; continuity is not established across these gaps.",
+        "Observed intervals differ from the source card's approximate 15-minute description.",
+        "Units are not declared in the available source documentation; values retain source units as unknown."
+      ]
+    }
+  },
+  "cross_file_overlap": {
+    "pairwise": {
+      "CurrentVoltage.csv__Overview.csv": {
+        "left_unique_timestamps": 18915,
+        "right_unique_timestamps": 19376,
+        "exact_shared_timestamps": 18729,
+        "jaccard_overlap": 0.9574174419793477,
+        "overlap_start": "2019-06-25T13:06:00",
+        "overlap_end": "2020-04-14T00:30:00"
+      },
+      "CurrentVoltage.csv__Power.csv": {
+        "left_unique_timestamps": 18915,
+        "right_unique_timestamps": 18871,
+        "exact_shared_timestamps": 18711,
+        "jaccard_overlap": 0.9809174311926605,
+        "overlap_start": "2019-06-25T13:06:00",
+        "overlap_end": "2020-04-14T00:30:00"
+      },
+      "CurrentVoltage.csv__PowerFactor.csv": {
+        "left_unique_timestamps": 18915,
+        "right_unique_timestamps": 18877,
+        "exact_shared_timestamps": 18587,
+        "jaccard_overlap": 0.9678208799791721,
+        "overlap_start": "2019-06-27T10:51:00",
+        "overlap_end": "2020-04-14T00:30:00"
+      },
+      "CurrentVoltage.csv__TotalPower.csv": {
+        "left_unique_timestamps": 18915,
+        "right_unique_timestamps": 18842,
+        "exact_shared_timestamps": 18432,
+        "jaccard_overlap": 0.9537904269081501,
+        "overlap_start": "2019-06-27T10:51:00",
+        "overlap_end": "2020-04-14T00:30:00"
+      },
+      "Overview.csv__Power.csv": {
+        "left_unique_timestamps": 19376,
+        "right_unique_timestamps": 18871,
+        "exact_shared_timestamps": 18578,
+        "jaccard_overlap": 0.9445320046774112,
+        "overlap_start": "2019-06-25T13:06:00",
+        "overlap_end": "2020-04-14T00:30:00"
+      },
+      "Overview.csv__PowerFactor.csv": {
+        "left_unique_timestamps": 19376,
+        "right_unique_timestamps": 18877,
+        "exact_shared_timestamps": 18481,
+        "jaccard_overlap": 0.9347056443455392,
+        "overlap_start": "2019-06-27T10:51:00",
+        "overlap_end": "2020-04-14T00:30:00"
+      },
+      "Overview.csv__TotalPower.csv": {
+        "left_unique_timestamps": 19376,
+        "right_unique_timestamps": 18842,
+        "exact_shared_timestamps": 18370,
+        "jaccard_overlap": 0.925534058847239,
+        "overlap_start": "2019-06-27T10:51:00",
+        "overlap_end": "2020-04-14T00:30:00"
+      },
+      "Power.csv__PowerFactor.csv": {
+        "left_unique_timestamps": 18871,
+        "right_unique_timestamps": 18877,
+        "exact_shared_timestamps": 18716,
+        "jaccard_overlap": 0.9833963850357293,
+        "overlap_start": "2019-06-27T10:51:00",
+        "overlap_end": "2020-04-14T00:30:00"
+      },
+      "Power.csv__TotalPower.csv": {
+        "left_unique_timestamps": 18871,
+        "right_unique_timestamps": 18842,
+        "exact_shared_timestamps": 18533,
+        "jaccard_overlap": 0.966266944734098,
+        "overlap_start": "2019-06-27T10:51:00",
+        "overlap_end": "2020-04-14T00:30:00"
+      },
+      "PowerFactor.csv__TotalPower.csv": {
+        "left_unique_timestamps": 18877,
+        "right_unique_timestamps": 18842,
+        "exact_shared_timestamps": 18654,
+        "jaccard_overlap": 0.9784421715184893,
+        "overlap_start": "2019-06-27T10:51:00",
+        "overlap_end": "2020-04-14T00:30:00"
+      }
+    },
+    "unique_timestamp_counts": {
+      "CurrentVoltage.csv": 18915,
+      "Overview.csv": 19376,
+      "Power.csv": 18871,
+      "PowerFactor.csv": 18877,
+      "TotalPower.csv": 18842
+    },
+    "all_five_exact_shared_timestamps": 18324
+  },
+  "modality_availability_after_minute_aggregation": {
+    "unique_electrical_timestamps": 19414,
+    "unique_thermal_condition_timestamps": 19376,
+    "electrical_only_timestamps": 648,
+    "thermal_only_timestamps": 610,
+    "paired_electrical_thermal_timestamps": 18766,
+    "all_five_file_exact_timestamps": 18324
+  },
+  "verified_source_alarm_target_candidate": {
+    "name": "recorded_oti_alarm_or_trip_at_timestamp",
+    "source_fields": [
+      "OTI_A",
+      "OTI_T"
+    ],
+    "definition": "1 if OTI_A or OTI_T is 1 in the minute; otherwise 0. Zero means no recorded OTI alarm/trip, not verified normal transformer operation.",
+    "counts_on_all_five_exact_timestamp_population": {
+      "no_recorded_oti_alarm_or_trip": 18268,
+      "recorded_oti_alarm_or_trip": 56
+    },
+    "counts_on_overview_timestamps": {
+      "no_recorded_oti_alarm_or_trip": 19276,
+      "recorded_oti_alarm_or_trip": 100
+    },
+    "positive_by_month": {
+      "2019-06": {
+        "0": 873,
+        "1": 0
+      },
+      "2019-07": {
+        "0": 1396,
+        "1": 25
+      },
+      "2019-08": {
+        "0": 2430,
+        "1": 29
+      },
+      "2019-09": {
+        "0": 2040,
+        "1": 2
+      },
+      "2019-10": {
+        "0": 2481,
+        "1": 0
+      },
+      "2019-11": {
+        "0": 2151,
+        "1": 0
+      },
+      "2019-12": {
+        "0": 1052,
+        "1": 0
+      },
+      "2020-01": {
+        "0": 1354,
+        "1": 0
+      },
+      "2020-02": {
+        "0": 1974,
+        "1": 0
+      },
+      "2020-03": {
+        "0": 1344,
+        "1": 0
+      },
+      "2020-04": {
+        "0": 1173,
+        "1": 0
+      }
+    },
+    "status": "candidate_target_requires_temporal_feasibility_and_leakage_review"
+  },
+  "unit_and_semantic_notes": [
+    "The Kaggle data card describes OTI, WTI, ATI, and OLI as indicators; it does not establish degrees Celsius or other physical units.",
+    "OTI_A is described as an oil-temperature-indicator alarm and OTI_T as an oil-temperature-indicator trip.",
+    "MOG_A is described as a magnetic oil gauge indicator; it is not assumed to be a confirmed alarm target.",
+    "Power-file channel meanings and all measurement units require additional source documentation; raw names are retained.",
+    "Intervals and duplicate timestamps are audited from minute-resolution timestamp strings; repeated records can conflict."
+  ]
+}

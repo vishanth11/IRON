@@ -1,0 +1,2 @@
+experiment_id,dataset_version,model_version,modality,split,seed,validation_rows,validation_positives,test_labels_used,runtime_seconds
+phase4_validation_reliability_suite_seed4204,Distributed Transformer Monitoring / Kaggle version 1,thermal_only__logistic_regression__seed42,thermal_only,validation,4204,2216,3,False,35.4483206999721

@@ -1,0 +1,193 @@
+# Configurable alert & monitoring rules for Phase 5 recorded-data replay.
+# IMPORTANT: Demonstration/user-configured policies are NOT certified transformer protection limits.
+
+policy_metadata:
+  version: "1.0"
+  disclaimer: "Research prototype policies only; not a substitute for certified protection relays."
+
+smoothing:
+  method: consecutive_abnormal
+  window_size: 3
+  persistence_count: 2
+  ema_alpha: 0.5
+  ema_threshold: 0.5
+
+hysteresis:
+  cooldown_windows: 2
+  recovery_consecutive_normal: 2
+
+rules:
+  ai_isolated_abnormal:
+    enabled: true
+    category: ai_classification
+    severity: OBSERVATION
+    provenance: user_configured
+    trigger: "raw_prediction == 1 and smoothed_prediction == 0"
+    persistence_windows: 1
+    description: "Isolated AI positive window; held at OBSERVATION pending persistence."
+
+  ai_persistent_abnormal:
+    enabled: true
+    category: ai_classification
+    severity: WARNING
+    provenance: user_configured
+    trigger: "smoothed_prediction == 1"
+    persistence_windows: 2
+    recovery_windows: 2
+    description: "Persistent AI positive prediction across consecutive windows."
+
+  ai_high_score_persistent:
+    enabled: true
+    category: ai_classification
+    severity: WARNING
+    provenance: demonstration_only
+    warning_threshold: 0.85
+    critical_threshold: 0.98
+    recovery_threshold: 0.50
+    units: uncalibrated_model_score
+    persistence_windows: 3
+    recovery_windows: 2
+    description: "Uncalibrated positive-class model score exceeds configured demonstration threshold."
+
+  source_indicator_oti_alarm:
+    enabled: true
+    category: measurement_threshold
+    severity: CRITICAL
+    provenance: source_documented
+    applicable_measurement: "Overview:OTI_A / Overview:OTI_T"
+    units: binary_state
+    source_documentation: "Kaggle Distributed Transformer Monitoring card: OTI_A=alarm, OTI_T=trip."
+    warning_threshold: 1.0
+    critical_threshold: 1.0
+    recovery_threshold: 0.0
+    persistence_windows: 1
+    recovery_windows: 1
+    description: "Source-documented oil temperature indicator alarm/trip state active in recording."
+
+  oil_level_indicator_low_demo:
+    enabled: true
+    category: measurement_threshold
+    severity: WARNING
+    provenance: demonstration_only
+    applicable_measurement: "Overview:OLI"
+    units: unknown
+    source_documentation: "Unit unconfirmed in Kaggle source; demonstration lower bound only."
+    warning_threshold: 45.0
+    critical_threshold: 38.0
+    recovery_threshold: 50.0
+    persistence_windows: 2
+    recovery_windows: 2
+    description: "Demonstration-only low oil-level indicator rule (unit unconfirmed)."
+
+  sensor_incomplete_or_conflict:
+    enabled: true
+    category: data_quality
+    severity: WARNING
+    provenance: user_configured
+    persistence_windows: 1
+    recovery_windows: 1
+    description: "Missing channels, NaN values, or conflicting duplicate-minute source flags."
+
+  sensor_data_stale:
+    enabled: true
+    category: sensor_health
+    severity: WARNING
+    provenance: user_configured
+    persistence_windows: 1
+    recovery_windows: 1
+    description: "Modality observation older than configured synchronization tolerance."
+
+  model_out_of_distribution:
+    enabled: true
+    category: model_reliability
+    severity: OBSERVATION
+    provenance: user_configured
+    persistence_windows: 3
+    recovery_windows: 2
+    description: "Repeated out-of-distribution input regime detected; does not imply a physical fault."
+
+  model_high_uncertainty:
+    enabled: true
+    category: model_reliability
+    severity: OBSERVATION
+    provenance: user_configured
+    entropy_threshold: 0.55
+    units: nats
+    persistence_windows: 3
+    recovery_windows: 2
+    description: "Sustained elevated predictive entropy."
+
+  # Phase 7 hardware-originated alert rules (separate from AI transformer-condition alerts)
+  hw_sensor_disconnected:
+    enabled: true
+    category: SENSOR_DISCONNECTED
+    severity: WARNING
+    provenance: user_configured
+    persistence_windows: 1
+    recovery_windows: 2
+    description: "Physical or bench sensor reported disconnected or missing reading."
+
+  hw_sensor_out_of_range:
+    enabled: true
+    category: SENSOR_OUT_OF_RANGE
+    severity: WARNING
+    provenance: user_configured
+    persistence_windows: 1
+    recovery_windows: 2
+    description: "Sensor measurement outside configured safe hardware range."
+
+  hw_sensor_uncalibrated:
+    enabled: true
+    category: SENSOR_UNCALIBRATED
+    severity: OBSERVATION
+    provenance: user_configured
+    persistence_windows: 1
+    recovery_windows: 1
+    description: "Sensor lacks verified bench calibration constants."
+
+  hw_communication_lost:
+    enabled: true
+    category: COMMUNICATION_LOST
+    severity: WARNING
+    provenance: user_configured
+    persistence_windows: 1
+    recovery_windows: 1
+    description: "ESP32 communication disconnected or timed out."
+
+  hw_packet_loss:
+    enabled: true
+    category: PACKET_LOSS
+    severity: WARNING
+    provenance: user_configured
+    max_loss_rate: 0.05
+    persistence_windows: 1
+    recovery_windows: 2
+    description: "Sequence gap or packet loss rate exceeded threshold."
+
+  hw_timestamp_error:
+    enabled: true
+    category: TIMESTAMP_ERROR
+    severity: WARNING
+    provenance: user_configured
+    persistence_windows: 1
+    recovery_windows: 2
+    description: "Duplicate or out-of-order hardware packet timestamp detected."
+
+  hw_data_stale:
+    enabled: true
+    category: DATA_STALE
+    severity: WARNING
+    provenance: user_configured
+    stale_seconds: 5.0
+    persistence_windows: 1
+    recovery_windows: 1
+    description: "Hardware packet exceeded configured freshness window."
+
+  hw_service_failure:
+    enabled: true
+    category: HARDWARE_SERVICE_FAILURE
+    severity: CRITICAL
+    provenance: user_configured
+    persistence_windows: 1
+    recovery_windows: 1
+    description: "Gateway acquisition or persistence service error."

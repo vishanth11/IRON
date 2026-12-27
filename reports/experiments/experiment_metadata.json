@@ -1,0 +1,73 @@
+{
+  "dataset_version": "Distributed Transformer Monitoring / Kaggle version 1",
+  "target": "recorded_oti_alarm_or_trip",
+  "target_semantics": "No recorded OTI alarm or trip; not verified normal operation",
+  "random_seed": 42,
+  "fixed_model_configs": {
+    "dummy_most_frequent": {
+      "family": "dummy",
+      "scale": false
+    },
+    "logistic_regression": {
+      "family": "linear",
+      "scale": true,
+      "C": 1.0,
+      "max_iter": 2000,
+      "class_weight": "balanced"
+    },
+    "random_forest": {
+      "family": "tree",
+      "scale": false,
+      "n_estimators": 300,
+      "max_depth": 8,
+      "min_samples_leaf": 5,
+      "class_weight": "balanced_subsample"
+    },
+    "hist_gradient_boosting": {
+      "family": "boosting",
+      "scale": false,
+      "max_iter": 100,
+      "learning_rate": 0.08,
+      "max_leaf_nodes": 15,
+      "l2_regularization": 1.0
+    },
+    "linear_svm": {
+      "family": "svm",
+      "scale": true,
+      "kernel": "linear",
+      "class_weight": "balanced"
+    }
+  },
+  "split_summary": {
+    "train": {
+      "rows": 869,
+      "positive": 23,
+      "negative": 846,
+      "start": "2019-06-27T10:57:00",
+      "end": "2019-07-15T23:47:00"
+    },
+    "validation": {
+      "rows": 2216,
+      "positive": 3,
+      "negative": 2213,
+      "start": "2019-07-16T00:00:00",
+      "end": "2019-08-15T23:45:00"
+    },
+    "test": {
+      "rows": 14562,
+      "positive": 30,
+      "negative": 14532,
+      "start": "2019-08-16T00:00:00",
+      "end": "2020-04-14T00:30:00"
+    }
+  },
+  "test_used_for_selection": false,
+  "primary_comparison_population": "same quality-filtered sample IDs across all modalities",
+  "environment": {
+    "python": "3.12.10",
+    "scikit_learn": "1.10.0",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu": "AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD",
+    "logical_cpu_count": 16
+  }
+}

@@ -1,0 +1,72 @@
+# Phase 7 Sensor Configuration & Calibration Metadata
+# IMPORTANT: All sensors default to calibrated: false until verified on the bench.
+
+safety:
+  allow_physical_acquisition: false   # Must only be set true after isolation & safety checklist
+  max_bench_voltage_v: 30.0
+  max_bench_current_a: 10.0
+
+transport:
+  primary: serial
+  serial_port: null
+  baudrate: 115200
+  timeout_seconds: 2.0
+  stale_timeout_seconds: 5.0
+  max_queue_size: 256
+
+sensors:
+  voltage_v:
+    sensor_id: "sens_volt_01"
+    sensor_model: "unknown_isolated_voltage_transducer"
+    unit: "V"
+    valid_min: 0.0
+    valid_max: 30.0
+    calibration_offset: 0.0
+    calibration_gain: 1.0
+    calibrated: false
+    calibration_date: null
+    calibration_source: null
+    reference_instrument: null
+    interface: "ESP32 ADC / isolated transducer"
+
+  current_a:
+    sensor_id: "sens_curr_01"
+    sensor_model: "unknown_isolated_current_sensor"
+    unit: "A"
+    valid_min: 0.0
+    valid_max: 10.0
+    calibration_offset: 0.0
+    calibration_gain: 1.0
+    calibrated: false
+    calibration_date: null
+    calibration_source: null
+    reference_instrument: null
+    interface: "ESP32 ADC / isolated Hall-CT"
+
+  surface_temp_c:
+    sensor_id: "sens_stemp_01"
+    sensor_model: "unknown_insulated_temp_probe"
+    unit: "degC"
+    valid_min: -10.0
+    valid_max: 120.0
+    calibration_offset: 0.0
+    calibration_gain: 1.0
+    calibrated: false
+    calibration_date: null
+    calibration_source: null
+    reference_instrument: null
+    interface: "1-Wire / digital"
+
+  ambient_temp_c:
+    sensor_id: "sens_atemp_01"
+    sensor_model: "unknown_ambient_temp_probe"
+    unit: "degC"
+    valid_min: -10.0
+    valid_max: 60.0
+    calibration_offset: 0.0
+    calibration_gain: 1.0
+    calibrated: false
+    calibration_date: null
+    calibration_source: null
+    reference_instrument: null
+    interface: "1-Wire / I2C"

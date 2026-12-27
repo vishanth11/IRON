@@ -1,0 +1,80 @@
+[
+  {
+    "case": "highest_score_positive",
+    "sample_id": "78e66992b8128496046a",
+    "timestamp": "2019-07-16 13:45:00",
+    "actual_label": 1,
+    "thermal_logistic": {
+      "sample_id": "78e66992b8128496046a",
+      "timestamp": "2019-07-16 13:45:00",
+      "model_version": "thermal_only__logistic_regression__seed42",
+      "predicted_class": 1,
+      "predicted_probability_positive": 0.9060422405451514,
+      "decision_score": 2.2662406143018625,
+      "explanation_method": "exact_linear_shapley_relative_to_training_mean",
+      "causal_disclaimer": "Statistical model attribution only; does not establish physical fault causation."
+    },
+    "multimodal_logistic": {
+      "sample_id": "78e66992b8128496046a",
+      "timestamp": "2019-07-16 13:45:00",
+      "model_version": "multimodal__logistic_regression__seed42",
+      "predicted_class": 0,
+      "predicted_probability_positive": 1.5193260955100795e-09,
+      "decision_score": -20.304998957098267,
+      "explanation_method": "exact_linear_shapley_relative_to_training_mean",
+      "causal_disclaimer": "Statistical model attribution only; does not establish physical fault causation."
+    }
+  },
+  {
+    "case": "lowest_score_negative",
+    "sample_id": "e2abfc2be2f3025d58ca",
+    "timestamp": "2019-08-15 02:45:00",
+    "actual_label": 0,
+    "thermal_logistic": {
+      "sample_id": "e2abfc2be2f3025d58ca",
+      "timestamp": "2019-08-15 02:45:00",
+      "model_version": "thermal_only__logistic_regression__seed42",
+      "predicted_class": 0,
+      "predicted_probability_positive": 2.957470597335607e-05,
+      "decision_score": -10.428561514735225,
+      "explanation_method": "exact_linear_shapley_relative_to_training_mean",
+      "causal_disclaimer": "Statistical model attribution only; does not establish physical fault causation."
+    },
+    "multimodal_logistic": {
+      "sample_id": "e2abfc2be2f3025d58ca",
+      "timestamp": "2019-08-15 02:45:00",
+      "model_version": "multimodal__logistic_regression__seed42",
+      "predicted_class": 0,
+      "predicted_probability_positive": 1.8215794589831685e-21,
+      "decision_score": -47.754582993530846,
+      "explanation_method": "exact_linear_shapley_relative_to_training_mean",
+      "causal_disclaimer": "Statistical model attribution only; does not establish physical fault causation."
+    }
+  },
+  {
+    "case": "highest_score_false_positive",
+    "sample_id": "ca38c66ac4fde0a8e003",
+    "timestamp": "2019-07-17 09:47:00",
+    "actual_label": 0,
+    "thermal_logistic": {
+      "sample_id": "ca38c66ac4fde0a8e003",
+      "timestamp": "2019-07-17 09:47:00",
+      "model_version": "thermal_only__logistic_regression__seed42",
+      "predicted_class": 1,
+      "predicted_probability_positive": 0.9770338181799324,
+      "decision_score": 3.750498487506497,
+      "explanation_method": "exact_linear_shapley_relative_to_training_mean",
+      "causal_disclaimer": "Statistical model attribution only; does not establish physical fault causation."
+    },
+    "multimodal_logistic": {
+      "sample_id": "ca38c66ac4fde0a8e003",
+      "timestamp": "2019-07-17 09:47:00",
+      "model_version": "multimodal__logistic_regression__seed42",
+      "predicted_class": 0,
+      "predicted_probability_positive": 4.944566890439252e-13,
+      "decision_score": -28.335316833034256,
+      "explanation_method": "exact_linear_shapley_relative_to_training_mean",
+      "causal_disclaimer": "Statistical model attribution only; does not establish physical fault causation."
+    }
+  }
+]

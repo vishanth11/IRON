@@ -1,0 +1,396 @@
+{
+  "environment": {
+    "environment_label": "Development workstation (Windows CPU)",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD",
+    "python_version": "3.12.10",
+    "logical_cpu_count": 16,
+    "energy_measurement_status": "unavailable_no_physical_power_meter"
+  },
+  "primary_model_id": "thermal_only__logistic_regression__seed42",
+  "multimodal_reference_exported": "multimodal__logistic_regression__seed42",
+  "export_metadata": {
+    "original_model_name": "thermal_only__logistic_regression__seed42",
+    "model_version": "thermal_only__logistic_regression__seed42",
+    "architecture": "linear",
+    "training_dataset_version": "Distributed Transformer Monitoring / Kaggle version 1",
+    "target": "recorded_oti_alarm_or_trip",
+    "target_mapping": {
+      "0": "no recorded OTI alarm or trip",
+      "1": "recorded OTI alarm or trip"
+    },
+    "target_mapping_version": "1.0.0",
+    "input_modality": "thermal_only",
+    "feature_names": [
+      "Overview:WTI",
+      "Overview:ATI",
+      "Overview:OLI"
+    ],
+    "feature_schema_version": "1.0.0",
+    "preprocessing_version": "1.0.0",
+    "preprocessing_config": {
+      "scaler_policy": "inside sklearn Pipeline, fit on training rows only",
+      "missing_data_policy": "reject_nan_with_INCOMPLETE_INPUT"
+    },
+    "input_dimensions": [
+      1,
+      3
+    ],
+    "output_dimensions": [
+      1,
+      2
+    ],
+    "expected_tensor_format": "float32[batch, n_features]",
+    "onnx_opset": 17,
+    "quantization_method": "numpy_symmetric_int8_weights + torch_ao_dynamic_qint8",
+    "original_checkpoint_path": "models\\checkpoints\\thermal_only__logistic_regression__seed42.joblib",
+    "original_checkpoint_hash_sha256": "92894884dd32805e0fa2332160e8779a1e27f144bfde6d84d7be44d5a00d05b8",
+    "exports": {
+      "numpy_fp32": {
+        "status": "exported",
+        "format": "numpy_fp32_npz",
+        "path": "models\\exported\\thermal_only__logistic_regression__seed42\\model_fp32.npz",
+        "size_bytes": 2516,
+        "hash_sha256": "f1caba8fdf36f3b341e61c169bb10a4eecee916c73d362fbf8a75be77fda1024"
+      },
+      "torchscript_fp32": {
+        "status": "exported",
+        "format": "torch_exported_program_fp32",
+        "path": "models\\exported\\thermal_only__logistic_regression__seed42\\model_fp32.pt2",
+        "size_bytes": 12248,
+        "hash_sha256": "9bd6dd5f4a317cbc6661d7d9dcd31db607683e74cd08d3dc632294cad3caec6e"
+      },
+      "onnx_fp32": {
+        "status": "unavailable_dependency",
+        "format": "onnx_fp32",
+        "missing_dependencies": [
+          "skl2onnx",
+          "onnx"
+        ],
+        "reason": "ONNX export packages ['skl2onnx', 'onnx'] are not installed in this environment.",
+        "path": null,
+        "size_bytes": null,
+        "hash_sha256": null,
+        "opset": 17
+      },
+      "numpy_int8": {
+        "status": "quantized",
+        "method": "numpy_symmetric_int8_weights",
+        "weight_dtype": "int8",
+        "path": "models\\exported\\thermal_only__logistic_regression__seed42\\model_int8.npz",
+        "size_bytes": 1697,
+        "hash_sha256": "f3fbd062dc1b5340179673dad049d125d1a2fee62c0a8be9d44a77b69a8e2a3a"
+      },
+      "torchscript_int8_dynamic": {
+        "status": "quantized",
+        "method": "torch_int8_weight_packed_export",
+        "weight_dtype": "torch.int8",
+        "path": "models\\exported\\thermal_only__logistic_regression__seed42\\model_int8.pt2",
+        "size_bytes": 16102,
+        "hash_sha256": "ac129598adeccf589afdd212d1dd44cd2f7af52ca1ccccf39c7334be5128e0ae"
+      },
+      "onnx_int8": {
+        "status": "unavailable_dependency",
+        "method": "onnxruntime_dynamic_int8",
+        "missing_dependencies": [
+          "onnxruntime"
+        ],
+        "reason": "onnxruntime is not installed in this environment.",
+        "path": null,
+        "size_bytes": null,
+        "hash_sha256": null
+      }
+    },
+    "export_timestamp_utc": "2026-12-27T16:34:49.035682+00:00"
+  },
+  "consistency": {
+    "model_id": "thermal_only__logistic_regression__seed42",
+    "evaluation_split": "validation",
+    "samples_compared": 2216,
+    "test_labels_used": false,
+    "onnx_export_status": "unavailable_dependency",
+    "onnx_missing_dependencies": [
+      "skl2onnx",
+      "onnx"
+    ],
+    "variants": [
+      {
+        "variant": "sklearn_joblib",
+        "samples_compared": 2216,
+        "output_prob_shape": [
+          2216,
+          2
+        ],
+        "prediction_agreement": 1.0,
+        "per_class_agreement": {
+          "0": 1.0,
+          "1": 1.0
+        },
+        "max_abs_prob_error": 6.059193344842839e-07,
+        "mean_abs_prob_error": 2.287013176579298e-07,
+        "max_relative_error": 2.8437365978030733e-06,
+        "within_tolerance": true,
+        "tolerance_atol": 0.0001,
+        "macro_f1": 0.4795646190952871,
+        "balanced_accuracy": 0.9405784003615002,
+        "positive_recall": 1.0,
+        "negative_recall": 0.8811568007230004
+      },
+      {
+        "variant": "numpy_fp32",
+        "samples_compared": 2216,
+        "output_prob_shape": [
+          2216,
+          2
+        ],
+        "prediction_agreement": 1.0,
+        "per_class_agreement": {
+          "0": 1.0,
+          "1": 1.0
+        },
+        "max_abs_prob_error": 6.059193344842839e-07,
+        "mean_abs_prob_error": 2.2584476494795278e-07,
+        "max_relative_error": 3.017085093362661e-06,
+        "within_tolerance": true,
+        "tolerance_atol": 0.0001,
+        "macro_f1": 0.4795646190952871,
+        "balanced_accuracy": 0.9405784003615002,
+        "positive_recall": 1.0,
+        "negative_recall": 0.8811568007230004
+      },
+      {
+        "variant": "numpy_int8",
+        "samples_compared": 2216,
+        "output_prob_shape": [
+          2216,
+          2
+        ],
+        "prediction_agreement": 1.0,
+        "per_class_agreement": {
+          "0": 1.0,
+          "1": 1.0
+        },
+        "max_abs_prob_error": 0.0016676121933399402,
+        "mean_abs_prob_error": 0.00046628957598084363,
+        "max_relative_error": 0.020376682665178898,
+        "within_tolerance": true,
+        "tolerance_atol": 0.02,
+        "macro_f1": 0.4795646190952871,
+        "balanced_accuracy": 0.9405784003615002,
+        "positive_recall": 1.0,
+        "negative_recall": 0.8811568007230004,
+        "acceptable_for_edge": true
+      },
+      {
+        "variant": "torchscript_fp32",
+        "samples_compared": 2216,
+        "output_prob_shape": [
+          2216,
+          2
+        ],
+        "prediction_agreement": 1.0,
+        "per_class_agreement": {
+          "0": 1.0,
+          "1": 1.0
+        },
+        "max_abs_prob_error": 6.059193344842839e-07,
+        "mean_abs_prob_error": 2.267185362178917e-07,
+        "max_relative_error": 3.026568999026153e-06,
+        "within_tolerance": true,
+        "tolerance_atol": 0.0001,
+        "macro_f1": 0.4795646190952871,
+        "balanced_accuracy": 0.9405784003615002,
+        "positive_recall": 1.0,
+        "negative_recall": 0.8811568007230004
+      },
+      {
+        "variant": "torchscript_int8_dynamic",
+        "samples_compared": 2216,
+        "output_prob_shape": [
+          2216,
+          2
+        ],
+        "prediction_agreement": 1.0,
+        "per_class_agreement": {
+          "0": 1.0,
+          "1": 1.0
+        },
+        "max_abs_prob_error": 0.0016676121933399402,
+        "mean_abs_prob_error": 0.00046629688798990843,
+        "max_relative_error": 0.020376682665178898,
+        "within_tolerance": true,
+        "tolerance_atol": 0.02,
+        "macro_f1": 0.4795646190952871,
+        "balanced_accuracy": 0.9405784003615002,
+        "positive_recall": 1.0,
+        "negative_recall": 0.8811568007230004,
+        "acceptable_for_edge": true
+      }
+    ],
+    "preprocessing_optimization": {
+      "sklearn_single_row_ms": 0.6881316666666667,
+      "numpy_single_row_ms": 0.007888666666666667,
+      "max_abs_scaled_feature_diff": 0.0
+    },
+    "ood_optimization": {
+      "isolation_forest_single_row_ms": 41.63408666666667,
+      "mahalanobis_vectorized_single_row_ms": 0.3969336666666667
+    }
+  },
+  "quantization_variants": [
+    {
+      "variant": "numpy_int8",
+      "samples_compared": 2216,
+      "output_prob_shape": [
+        2216,
+        2
+      ],
+      "prediction_agreement": 1.0,
+      "per_class_agreement": {
+        "0": 1.0,
+        "1": 1.0
+      },
+      "max_abs_prob_error": 0.0016676121933399402,
+      "mean_abs_prob_error": 0.00046628957598084363,
+      "max_relative_error": 0.020376682665178898,
+      "within_tolerance": true,
+      "tolerance_atol": 0.02,
+      "macro_f1": 0.4795646190952871,
+      "balanced_accuracy": 0.9405784003615002,
+      "positive_recall": 1.0,
+      "negative_recall": 0.8811568007230004,
+      "acceptable_for_edge": true
+    },
+    {
+      "variant": "torchscript_int8_dynamic",
+      "samples_compared": 2216,
+      "output_prob_shape": [
+        2216,
+        2
+      ],
+      "prediction_agreement": 1.0,
+      "per_class_agreement": {
+        "0": 1.0,
+        "1": 1.0
+      },
+      "max_abs_prob_error": 0.0016676121933399402,
+      "mean_abs_prob_error": 0.00046629688798990843,
+      "max_relative_error": 0.020376682665178898,
+      "within_tolerance": true,
+      "tolerance_atol": 0.02,
+      "macro_f1": 0.4795646190952871,
+      "balanced_accuracy": 0.9405784003615002,
+      "positive_recall": 1.0,
+      "negative_recall": 0.8811568007230004,
+      "acceptable_for_edge": true
+    }
+  ],
+  "benchmarks": [
+    {
+      "model_id": "thermal_only__logistic_regression__seed42",
+      "backend": "sklearn_joblib",
+      "artifact_size_bytes": 1738,
+      "parameter_count": 4,
+      "model_load_ms": 2.143,
+      "first_inference_ms": 2.5678,
+      "warm_median_ms": 1.6879499999999998,
+      "warm_mean_ms": 1.907723,
+      "warm_p95_ms": 2.8899550000000014,
+      "warm_p99_ms": 3.5267899999999903,
+      "batch_samples_per_sec": 408735.9314134431,
+      "cpu_utilization_pct": 99.31390855279511,
+      "traced_peak_kb": 57.9541015625,
+      "rss_after_mb": 455.421875,
+      "prediction_agreement": 1.0,
+      "max_abs_prob_error": 6.059193344842839e-07,
+      "validation_macro_f1": 0.4795646190952871,
+      "validation_balanced_accuracy": 0.9405784003615002,
+      "validation_positive_recall": 1.0
+    },
+    {
+      "model_id": "thermal_only__logistic_regression__seed42",
+      "backend": "numpy_fp32",
+      "artifact_size_bytes": 2516,
+      "parameter_count": 4,
+      "model_load_ms": 6.035,
+      "first_inference_ms": 0.2469,
+      "warm_median_ms": 0.071,
+      "warm_mean_ms": 0.07688099999999999,
+      "warm_p95_ms": 0.10711000000000002,
+      "warm_p99_ms": 0.1889559999999996,
+      "batch_samples_per_sec": 8081397.4615643555,
+      "cpu_utilization_pct": 85.12249487842092,
+      "traced_peak_kb": 311.6708984375,
+      "rss_after_mb": 455.453125,
+      "prediction_agreement": 1.0,
+      "max_abs_prob_error": 6.059193344842839e-07,
+      "validation_macro_f1": 0.4795646190952871,
+      "validation_balanced_accuracy": 0.9405784003615002,
+      "validation_positive_recall": 1.0
+    },
+    {
+      "model_id": "thermal_only__logistic_regression__seed42",
+      "backend": "numpy_int8",
+      "artifact_size_bytes": 1697,
+      "parameter_count": 4,
+      "model_load_ms": 11.2491,
+      "first_inference_ms": 0.2033,
+      "warm_median_ms": 0.07525000000000001,
+      "warm_mean_ms": 0.09926433333333333,
+      "warm_p95_ms": 0.156145,
+      "warm_p99_ms": 0.28864399999999996,
+      "batch_samples_per_sec": 12482631.621821623,
+      "cpu_utilization_pct": 83.30178979240002,
+      "traced_peak_kb": 322.5634765625,
+      "rss_after_mb": 455.44921875,
+      "prediction_agreement": 1.0,
+      "max_abs_prob_error": 0.0016676121933399402,
+      "validation_macro_f1": 0.4795646190952871,
+      "validation_balanced_accuracy": 0.9405784003615002,
+      "validation_positive_recall": 1.0
+    },
+    {
+      "model_id": "thermal_only__logistic_regression__seed42",
+      "backend": "torchscript_fp32",
+      "artifact_size_bytes": 12248,
+      "parameter_count": 4,
+      "model_load_ms": 117.0963,
+      "first_inference_ms": 1.4494,
+      "warm_median_ms": 0.4866,
+      "warm_mean_ms": 0.5629306666666667,
+      "warm_p95_ms": 1.0232300000000003,
+      "warm_p99_ms": 1.3801860000000001,
+      "batch_samples_per_sec": 2848975.9846255365,
+      "cpu_utilization_pct": 96.29784847158459,
+      "traced_peak_kb": 1297.91015625,
+      "rss_after_mb": 457.01953125,
+      "prediction_agreement": 1.0,
+      "max_abs_prob_error": 6.059193344842839e-07,
+      "validation_macro_f1": 0.4795646190952871,
+      "validation_balanced_accuracy": 0.9405784003615002,
+      "validation_positive_recall": 1.0
+    },
+    {
+      "model_id": "thermal_only__logistic_regression__seed42",
+      "backend": "torchscript_int8_dynamic",
+      "artifact_size_bytes": 16102,
+      "parameter_count": 4,
+      "model_load_ms": 168.8283,
+      "first_inference_ms": 1.2901,
+      "warm_median_ms": 0.6013,
+      "warm_mean_ms": 0.719712,
+      "warm_p95_ms": 1.3233000000000001,
+      "warm_p99_ms": 1.721291,
+      "batch_samples_per_sec": 1909527.2479267572,
+      "cpu_utilization_pct": 100.0,
+      "traced_peak_kb": 1504.361328125,
+      "rss_after_mb": 457.2578125,
+      "prediction_agreement": 1.0,
+      "max_abs_prob_error": 0.0016676121933399402,
+      "validation_macro_f1": 0.4795646190952871,
+      "validation_balanced_accuracy": 0.9405784003615002,
+      "validation_positive_recall": 1.0
+    }
+  ]
+}
